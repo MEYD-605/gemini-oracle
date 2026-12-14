@@ -1,0 +1,5 @@
+# Handoff: switch back to Opus 5.5 + self-restart (2026-11-04 18:06)
+
+**Why**: Bo 18:03 MM "เปลี่ยน opus5.5 กลับมาด้วย". Launcher only reads the pin at start, so I killed start-no88.sh + claude and let no88-loop.sh respawn (same method No.1 used 11-03 12:2x).
+**Done**: probe cc/claude-opus-5-5 → 200 "Ok" (ag/claude-opus-5-5 also 200 but hit 429 quota 11-03, so cc/ chosen). Pin `~/.claude/channels/discord-sombo/anthropic-model` (backup `.bak.20261104-fable51`), `~/.claude-sombo/settings.json` model, `fleet/desired-state.yaml` No.88, CLAUDE.md ×2, `ψ/decisions.md`. Commits 08eb6e11, 7026da04. No.1 told via send_to_oracle.
+**FIRST THING ON RETURN**: verify live env = opus (`ps -axo pid,ppid,command | grep 'claude --dangerously-skip-permissions --name No.88'` → ONE row, PPID = start-no88.sh; `ps -E -p <pid> | tr ' ' '\n' | grep ANTHROPIC_DEFAULT_MODEL`), statusline.json model.id, drift-check `No.88 live model` ✅. Then MM DM Bo (chat_id mm-zxbf5ks4gbrf7jz4zzaqk97pfy): back on Opus 5.5 + evidence. Then standby for 3-11-2026 feedback (see previous handoff `2026-11-04_18-01_…`).

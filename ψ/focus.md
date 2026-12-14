@@ -26,4 +26,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-15 02:29 · Q: มึงพัฒนาให้มันเป็นเฮดเรท เพิ่มด้วย100% เลย ใช้ anything craft ช่วย ก็ได้นะลองดูก่อนแล้วกัน → A: กำลังเริ่มขั้นตอนที่ 1: ใช้ `craft-anything-cli` โหมดเจาะลึกตรวจโครงสร้างภายในไฟล์ `Lightroom.exe` เพื่อตรวจสอบธงการทำงานแบบ headless และการคืนค่าโปรเซสตอนปิดโปรแกรมครับ กำลังรัน `craft-anything-cli`  (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-15 02:30 · Q: มึงพัฒนาให้มันเป็นเฮดเรท เพิ่มด้วย100% เลย ใช้ anything craft ช่วย ก็ได้นะลองดูก่อนแล้วกัน → A: กำลังเริ่มขั้นตอนที่ 1: ใช้ `craft-anything-cli` โหมดเจาะลึกตรวจโครงสร้างภายในไฟล์ `Lightroom.exe` เพื่อตรวจสอบธงการทำงานแบบ headless และการคืนค่าโปรเซสตอนปิดโปรแกรมครับ กำลังรัน `craft-anything-cli`  (full: ψ/memory/logs/omb-body.log)
