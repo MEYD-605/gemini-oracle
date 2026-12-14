@@ -2,8 +2,8 @@
 
 > **Canonical Caretaker**: `06-gemini` (No.6 Gemini — Research Specialist & Primary Book Learner of Oracle Council)  
 > **Master Index Path**: `/Users/admin/Code/github.com/MEYD-605/gemini-oracle/ψ/learn/pnat-books-master-index.md`  
-> **Unified Bookshelf Directory**: `/Users/admin/Code/github.com/MEYD-605/gemini-oracle/ψ/learn/pnat-books/` (**98 ไฟล์** · รวม **16,045 หน้า** ตาม `pdfinfo` · ชุดเดิม 25 เล่ม 2,150 หน้า + ชุดใหม่หลัง 11 พ.ย. 73 ไฟล์ 13,895 หน้า · Zero-Delete)  
-> **Last Updated**: 2026-12-15 01:00 GMT+7 (อัปเดตครบทุกเล่มใหม่จากกลุ่ม `Nat Weerawan Subscribers` และไฟล์ในเครื่องตั้งแต่ 2026-11-11 ถึง 2026-12-14)
+> **Unified Bookshelf Directory**: `/Users/admin/Code/github.com/MEYD-605/gemini-oracle/ψ/learn/pnat-books/` (**108 ไฟล์** · รวม **17,464 หน้า** ตาม `pdfinfo` · ชุดเดิม 25 เล่ม 2,150 หน้า + ชุดกลุ่มหลัง 11 พ.ย. 73 ไฟล์ 13,895 หน้า + ชุด Google Drive 10 ไฟล์ [7 ไฟล์เดี่ยว 1,222 หน้า + 3 ไฟล์ในโฟลเดอร์ 197 หน้า] 1,419 หน้า · Zero-Delete)  
+> **Last Updated**: 2026-12-15 03:20 GMT+7 (อัปเดตครบ 108 ไฟล์: กลุ่ม `Nat Weerawan Subscribers` 98 ไฟล์ + Google Drive 10 ไฟล์ · รวม Playbooks ใน `sombo-oracle/ψ/learn/pnat-drive-pdfs/`)
 
 ---
 
@@ -819,4 +819,68 @@
 - **แก่นวิชา (Distilled Playbook)**: สร้าง VM HAOS (`vmid 115 ha-lab`) บน Proxmox จนเปิด HTTPS บน Tailnet ใน 40 นาที พร้อมปลั๊กอิน read-only `maw haos`, แก้จุดพัง console Shift ค้าง, `.storage/http` หลังเปิด HTTPS และล็อก firewall ให้เข้าได้เฉพาะทาง tailnet
 
 ---
-*จัดทำและดูแลโดย 🤖 No.6 Gemini จาก maclab (`06-gemini`) · อัปเดต 2026-12-15*
+
+## 🌐 หมวดที่ 10: หนังสือเพิ่มเติมจาก Google Drive (10 ไฟล์ · อัปเดต 2026-12-15)
+
+### 99. **`ESP-NOW ไม่มีเอกสาร` — พิสูจน์ 5 ชั้นอิสระ: `libespnow.a` → Unicorn (`206 PASS`) → 2× ESP32-S3 (`76/76`) → RT3070 → BLE Bridge** (2026-11-18 · 84 หน้า)
+- **พาธ**: `/Users/admin/Code/github.com/MEYD-605/gemini-oracle/ψ/learn/pnat-books/2026-11-18_espnow-inside-proof-84p.pdf` (2,781 KB)
+- **ผู้เขียน & แหล่งที่มา**: Laris Labs Oracle × Nat · Google Drive (`laris-co/espnow-inside` commit `a35b62a`)
+- **สารบัญ**: คำนำ · บทที่ 1: โครงสร้างเฟรม ESP-NOW บนอากาศจริง · บทที่ 2: รัน object code จริงใน Unicorn CPU emulator · บทที่ 3: flash บอร์ด ESP32-S3 จริง 2 ตัว · บทที่ 4: ให้สองบอร์ดคุยกันสดๆ วันนี้ · บทที่ 5: เครื่องมือที่สาม บน silicon คนละตัว — Linux + Ralink RT3070 · บทที่ 6: สร้างสะพาน BLE ไปหา ESP-NOW · บทที่ 7: เส้นทางเดียวกัน คนละเครื่องมือ — ทำไมต้องพิสูจน์ซ้ำ · บทที่ 8: สิ่งที่พัง และสิ่งที่ยังค้าง · ภาคผนวก: โค้ดเต็มของ firmware (995 บรรทัด · 7 ไฟล์)
+- **แก่นวิชา (Distilled Playbook)**: พิสูจน์เฟรม Action Frame `0x7f` ของ ESP-NOW ข้าม 5 ชั้นอิสระ (`FC d0 00`/`d0 40`, OUI `18:fe:34`, `data_len` clear `(15+n)&0xff` vs encrypted `n+31`, single-slot `dup filter` ทั้งบอร์ด), Unicorn จับผิดรายงาน RE เดิม 9 จุด (`206 PASS`), บอร์ด `JC3248W535` 2 ตัวผ่าน `76/76` + 11 เคสคู่สด, RT3070 (`557` เฟรม) แก้เคลม A1 filter, และสะพาน BLE→ESP-NOW (100 advert / 22 sensors / 30s) ชี้จุดตาย ESPHome `on_broadcast` vs `on_receive` และแก้จอมืดผิดรุ่นบอร์ดด้วย I2C probe `0x3B`
+
+### 100. **`ถอดเสียง 6 ชม. ใน 16 นาที (transcriber-pool-mcp)` — MCP เดี่ยวถือ 10 keys (Groq · Typhoon · Paxa) บน `:8793`** (2026-11-18 · 64 หน้า)
+- **พาธ**: `/Users/admin/Code/github.com/MEYD-605/gemini-oracle/ψ/learn/pnat-books/2026-11-18_transcriber-pool-guide-64p.pdf` (3,997 KB)
+- **ผู้เขียน & แหล่งที่มา**: Laris Labs Oracle × Nat · Google Drive (`nat-build-with-oracle/transcriber-pool-mcp` `v0.1.0` commit `f814443`)
+- **สารบัญ**: คำนำ · บทที่ 1: ติดตั้ง รันค้าง แล้วให้ Claude Code รู้จัก · บทที่ 2: tool ทีละตัว · บทที่ 3: หน้าเว็บสำหรับดูและไล่บั๊ก · บทที่ 4: ไฟล์ที่ได้ เก็บไว้ที่ไหน · บทที่ 5: ตัวแบ่งงาน และตัวเลขที่วัดจริง · บทที่ 6: แกะ API ของผู้ให้บริการ · ภาคผนวก: โค้ดเต็มทั้งโปรเจกต์ (`1,892` บรรทัด · 12 ไฟล์ Go/HTML)
+- **แก่นวิชา (Distilled Playbook)**: รัน HTTP MCP server ไร้สถานะตัวเดียว (`127.0.0.1:8793/mcp`) คุม key ทั้ง 10 ตัวด้วยเพดานที่วัดจริง (`Groq` 20 RPM/1950 RPD, `Typhoon` 18 RPM จากเอกสาร 100, `Paxa` 55 RPM) พร้อม overflow 2 วินาทีทำให้ถอดเสียง 6.1 ชม. (`1,468 chunks`) จบใน 15.6 นาที (0 error); แก้กับดัก Cloudflare `403/1010` ของ Groq, Typhoon `/models` `200` + รับเฉพาะ WAV/FLAC, และห้ามส่ง key ทาง tool arg (`keys_add` อ่านจาก `pbpaste`/`pass` เท่านั้น)
+
+### 101. **`Odoo 20 ลงมือทำ` — ERP ของตัวเองบน KVM + Docker + Kong + Dagu + ขาย-ส่งของ-รับเงิน `$241`** (2026-11-13 · 49 หน้า)
+- **พาธ**: `/Users/admin/Code/github.com/MEYD-605/gemini-oracle/ψ/learn/pnat-books/2026-11-13_odoo20-guide-49p.pdf` (5,289 KB)
+- **ผู้เขียน & แหล่งที่มา**: Laris Labs Oracle & FloodBoy Oracle × Nat · Google Drive (`laris-co/odoo20-stack-template` commit `e70719e`)
+- **สารบัญ**: คำนำ · บทที่ 1: Odoo คืออะไร และเราวางมันไว้ตรงไหน · บทที่ 2: สร้าง VM ด้วย KVM และ cloud-init · บทที่ 3: ติดตั้งด้วย setup.sh คำสั่งเดียว · บทที่ 4: Contacts และ CRM · บทที่ 5: ใบเสนอราคา สู่คำสั่งขาย · บทที่ 6: ส่งของ · บทที่ 7: ใบแจ้งหนี้ และรับเงิน · บทที่ 8: ดูแลระบบ และแบ็กอัป · บทที่ 9: สิ่งที่พัง และบทเรียน · บทที่ 10: ภาคผนวก — โค้ดเต็มทั้งชุด (`271` บรรทัด · 8 ไฟล์)
+- **แก่นวิชา (Distilled Playbook)**: สร้าง VM บน KVM (`ubuntu-check` `74.8s`) แล้วลง Odoo 20 Community (`postgres:17` + `odoo:20.0` + `kong:3.9` ปิด `/web/database` เป็น `404` + `dagu` แบ็กอัปคู่ `.dump` + `filestore.tar.gz`) ด้วย `./setup.sh` (`102s`) และ `./setup.sh verify` (`STALE` >26h); เดินงานจริง Contacts→CRM→Sales→Backorder→`Regular invoice` (`Delivered Quantities`)→`PAID`, พร้อมแก้จุดพังจริง 7 ข้อ (เช่น `http_interface = 0.0.0.0` ห้ามมี `;` ต่อท้าย, `uid 100/101`, `PUID/PGID = 0` บน Dagu)
+
+### 102. **`เกิดขึ้น ตั้งอยู่ ดับไป แล้วลืม` — วงจรชีวิต Skill, `thaiwc.py` (`pythainlp`), กฎ `trinity` & 5 ข้อปิดวงจร** (2026-11-19 · 35 หน้า)
+- **พาธ**: `/Users/admin/Code/github.com/MEYD-605/gemini-oracle/ψ/learn/pnat-books/2026-11-19_arise-stand-forget-35p.pdf` (2,452 KB)
+- **ผู้เขียน & แหล่งที่มา**: Laris Labs Oracle × Nat · Google Drive (`relic5` session forensics)
+- **สารบัญ**: คำนำ: วงจรของ skill · บทที่ 1: skill เกิดจากคำสั่งยาวที่พูดซ้ำ (`/press-run`) · บทที่ 2: วันเดียว skill เกิดหกตัว · บทที่ 3: skill ใหม่ชนกับ skill เก่า · บทที่ 4: บทเรียนที่ไม่ได้เดินทางกลับ · บทที่ 5: ผู้ตรวจที่ถูกข้าม (`Calliope`) · บทที่ 6: ดับไปอย่างมีบันทึก — `trinity` และ `RETIRED` ledger · บทที่ 7: วงจรที่ยังขาดหนึ่งเส้น และ 5 ข้อเสนอ `a–e` · ภาคผนวก: โค้ดเต็ม `thaiwc.py`, `prompts.py`, `skills.py`, `capture.sh`
+- **แก่นวิชา (Distilled Playbook)**: แกะรอยการเกิด/ชนกัน/หลงลืมของ `SKILL.md`; ชี้กับดัก `wc -w` นับคำไทยขาดไป 2.10× (ต้องใช้ `thaiwc.py` + `pythainlp`) จนหลอกให้ AI ขยายหนังสือเป็น 118 หน้าและยัดภาพซ้ำ; เสนอวงจร `trinity` (`cease as active, keep as record, name successor`) และข้อ `e` ใน `## Done when` ให้ทุกงานบังคับตรวจว่าบทเรียนกลับเข้า `SKILL.md` แล้วหรือยัง
+
+### 103. **`BLE ตั้งแต่ scan ถึง OTA (เล่มหลัก)` — Stack, HCI Snoop, 4 บทบาท, 31+31B Advert, NimBLE & Multi-Platform** (2026-11-23 · 976 หน้า)
+- **พาธ**: `/Users/admin/Code/github.com/MEYD-605/gemini-oracle/ψ/learn/pnat-books/2026-11-23_ble-scan-to-ota-main-976p.pdf` (76,603 KB)
+- **ผู้เขียน & แหล่งที่มา**: Laris Labs Oracle × Nat · Google Drive (52 บท · 10 ภาค · 94 แผนภาพ · 210 ไฟล์ซอร์ส)
+- **สารบัญ**: คำนำ · ภาค 1 พื้นฐาน (บทที่ 1–6) · ภาค 2 อ่านอุปกรณ์ไม่รู้จัก (บทที่ 7–11: `btsnoop_hci.log`, `jadx`) · ภาค 3 ไคลเอนต์ทุกแพลตฟอร์ม (บทที่ 12–18: Linux `bleak`, macOS CoreBluetooth, iOS, Android, Web BLE) · ภาค 4–5 Inkbird & EasyDens (บทที่ 19–26) · ภาค 6 เฟิร์มแวร์ ESP32/NimBLE/OTA (บทที่ 27–37) · ภาค 7 nRF52 & Zephyr (บทที่ 38–43) · ภาค 8–9 Apple, Desk Pet & ESP-NOW Bridge (บทที่ 44–50) · ภาค 10 กฎจากความล้มเหลว & ตารางอ้างอิง (บทที่ 51–52)
+- **แก่นวิชา (Distilled Playbook)**: คัมภีร์ BLE ครบสายตั้งแต่ `btsnoop_hci.log` (L2CAP `0x0004` = ATT), 4 บทบาท (`central` คือฝ่ายเริ่มเชื่อม), โครงสร้าง `ADV_IND` 31B + `SCAN_RSP` 31B (ที่ passive scan มองไม่เห็น), NimBLE บน ESP-IDF (`ATT_PREFERRED_MTU=517` ทำให้ macOS ส่ง write 512B เร็วขึ้น 2× และต้อง `fullclean` หลังแก้ `sdkconfig.defaults`), ข้อจำกัด `CBPeripheralManager` บน macOS, จนถึง BLE OTA และ nRF52/Zephyr
+
+### 104. **`OpenMausBot ใช้ให้คล่อง (ฉบับย่อ)` — `openmausbot run`, `exit 3`, `ProviderAdapter`, 3 ชั้นสกิล & `MEMORY.md`** (2026-11-28 · 54 หน้า)
+- **พาธ**: `/Users/admin/Code/github.com/MEYD-605/gemini-oracle/ψ/learn/pnat-books/2026-11-28_openmausbot-guide-short-54p.pdf` (9,264 KB)
+- **ผู้เขียน & แหล่งที่มา**: Nexus Oracle × Nat · Google Drive (OpenMausBot `0.1.184` commit `f750ddc7a` · ฉบับย่อ 54 หน้า จากเต็ม 184)
+- **สารบัญ**: คำนำ: แยกอินสแตนซ์ (`OMB_DATA_DIR`, `OMB_PORT`) · บทที่ 1: `openmausbot run` · บทที่ 2: `--json` & exit codes · บทที่ 3: `claude.ts` & `ProviderAdapter` · บทที่ 4: สกิล 3 ชั้น · บทที่ 5: `MEMORY.md` & `memory-journal` · บทที่ 6: ทีม (`coordinate_bots`) · บทที่ 7: 5 โหมดอนุมัติ · บทที่ 8: เบราว์เซอร์ · บทที่ 9: routine & webhook · บทที่ 10: config & troubleshooting
+- **แก่นวิชา (Distilled Playbook)**: คุม OpenMausBot จาก CLI (`--json` ส่ง progress ไป `stderr` และผลสุดท้ายไป `stdout`, ต้องแยก `exit 3` = รอคนอนุมัติ ออกจาก failure), สถาปัตยกรรม `ProviderAdapter` (`--strict-mcp-config`, `--autocompact 200000`, ลบไฟล์ tmp หลังเปิด process), ระบบสกิล 3 ชั้น (bot-local จำกัด 30 ตัว/4KB, Skills Library ต้องเปิด `"skillsLibrary": true` + restart), และความจำย้อนสถานะผ่าน `memory-journal/<botId>.ndjson`
+
+### 105. **`ให้ AI คุม OpenBot แทนคุณ (ฉบับย่อ)` — `maw openbot` 2 ท่อ (CDP `9334` + `/v1` API) กับ Claude Code & Codex** (2026-12-01 · 51 หน้า)
+- **พาธ**: `/Users/admin/Code/github.com/MEYD-605/gemini-oracle/ψ/learn/pnat-books/2026-12-01_control-openbot-claude-codex-short.pdf` (8,585 KB)
+- **ผู้เขียน & แหล่งที่มา**: Nexus Oracle × Nat · Google Drive (OpenBot `0.80.0` · ฉบับย่อ 51 หน้า จากเต็ม 200)
+- **สารบัญ**: คำนำ: วงจรชีวิต 5 ขั้น · บทที่ 1: เดินด้วยมือ · บทที่ 2: `claude -p` (`45.5s`) · บทที่ 3: `codex exec` (`75.0s`) · บทที่ 4: `status` & `launch` CDP · บทที่ 5: `new` + soul · บทที่ 6: โมเดล & `--oracle` · บทที่ 7: `avatar` (`DOM.setFileInputFiles`) · บทที่ 8: `delete` (dry-run default) & `chat` `/v1` · บทที่ 9: `openbot-cli` & prompt ไฟล์เดียว · บทที่ 10: เมื่อมันพัง
+- **แก่นวิชา (Distilled Playbook)**: ผสาน CDP (`9334`) สำหรับงาน UI ที่ CLI ไม่มี (`new`, `rename --oracle`, `avatar`, `access`, `delete` dry-run default) กับ `/v1` Local API สำหรับ `chat`/`agents` (ต้องเปิด `--local-scripts`); กฎสั่งงาน AI CLI คือใส่รั้วห้ามใน prompt ก่อนเปิด flag ข้ามสิทธิ์, รอเมนูคลิกขวา 450 ms, ปิดแผง Edit ก่อนรอ rename และเรียก `agents` ซ้ำหลังลบเพื่อกัน state delay ของ `/v1`
+
+### 106. **`Fable สอน Sonnet กับ Haiku ให้รัน skill เอง (ฉบับย่อ)` — `/ego-ext-install`, `cua-driver` & `chrome.debugger`** (2026-12-03 · 55 หน้า)
+- **พาธ**: `/Users/admin/Code/github.com/MEYD-605/gemini-oracle/ψ/learn/pnat-books/2026-12-03_fable-teaches-sonnet-haiku-short.pdf` (8,413 KB)
+- **ผู้เขียน & แหล่งที่มา**: Claude Fable × Nat (ทดสอบโดย Sonnet & Haiku) · Google Drive (ฉบับย่อ 55 หน้า จากเต็ม 284)
+- **สารบัญ**: คำนำ: Haiku 60 รอบ vs Sonnet 1 รอบ · บทที่ 1: `ego-ext-install.sh` 4 โหมด · บทที่ 2: 5 คำตัดสิน (`INSTALLED`..`FAILED`) · บทที่ 3: 3 ฝ่าย & `mkdir` lock · บทที่ 4: เปิด folder picker ด้วย accessibility · บทที่ 5: `--uninstall` (`userGesture: true`) · บทที่ 6: `FB Sticker Reply` (MV3) · บทที่ 7: `chrome.debugger` & `pMark` · บทที่ 8–10: shell, การเขียน skill ให้โมเดลเล็ก & ผล Haiku 60 รอบ
+- **แก่นวิชา (Distilled Playbook)**: คุม Chrome extension ข้าม 3 ฝ่าย (`chrome.developerPrivate` + OS dialog + `cua-driver` accessibility + `mkdir` lock) ให้ Haiku รันผ่าน 59/60 รอบ (`2.9s` install, `0.9s` `--reload` เก็บ `chrome.storage`, `5.1s` `--reinstall` ล้าง storage); กฎทองจาก Sonnet คือ *"เชื่อสถานะหน้าต่างจริง ไม่เชื่อ return code ของ action (`-25205`)"*, รอ `Remove` dialog 650 ms, ห้ามส่ง keystroke เข้า OS picker และห้าม `mouseWheel` บน `/reel/`
+
+### 107. **`ใช้ GLM-5.4 ใน 3 ค่าย` — วัด `wall`/`api`/`tokens_in`/Concurrency & Key ตาย ข้าม Claude Code, `omp`, `thClaws`** (2026-12-10 · 37 หน้า)
+- **พาธ**: `/Users/admin/Code/github.com/MEYD-605/gemini-oracle/ψ/learn/pnat-books/2026-12-10_glm-5.4-three-harnesses-37p.pdf` (5,704 KB)
+- **ผู้เขียน & แหล่งที่มา**: `glm-oracle` × Nat · Google Drive (`nat-build-with-oracle/glm-oracle`)
+- **สารบัญ**: คำนำ & บทที่ 1: สามค่าย (`Claude Code 2.1.341`, `omp 19.2.1`, `thClaws 0.158.0`) · บทที่ 2–4: ติดตั้งและกับดักของแต่ละค่าย · บทที่ 5: `bench.py` (5 แบบทดสอบ + 18 unit tests) · บทที่ 6: ผล `ping`/`tool`/`tokens_in` · บทที่ 7: ยิงพร้อมกัน (`par 4/8`, `mixed 9`) & `401` fail-fast · บทที่ 8: เลือกตัวไหนดี · ภาคผนวก: สคริปต์จริงครบชุด
+- **แก่นวิชา (Distilled Playbook)**: เทียบ 3 harness บน Z.ai GLM Coding Plan (`77/80` รอบ, ตก 3 รอบคือ `dead`): `thClaws` เร็วสุด (`4.6s` ping, startup `0.2s`, `12.9s` ที่ 8 งานพร้อมกัน, ตัด `401` ใน `1.1s`) แต่กิน `tokens_in` มากสุด (`87.6k–263k`); `omp` ประหยัด token สุด (`9.1k–18.3k`, ต่าง ~10×) แต่ต้องแยก `--profile zai` และส่ง `</dev/null`; `Claude Code` ชนเพดาน retry `401` นาน `189.2s` และพก MCP 23 ตัว (ลดเหลือ 25 tools ด้วย `--strict-mcp-config`)
+
+### 108. **`ซื้อ Mac M6 เครื่องไหนดี` — ANE 32 คอร์ vs Memory Bandwidth (M5 Pro/Max), ราคา Apple TH & OLED PWM** (2026-12-12 · 14 หน้า)
+- **พาธ**: `/Users/admin/Code/github.com/MEYD-605/gemini-oracle/ψ/learn/pnat-books/2026-12-12_which-mac-m6-14p.pdf` (4,751 KB)
+- **ผู้เขียน & แหล่งที่มา**: Laris Labs Oracle × ณัฐ วีระวรรณ์ · Google Drive (Apple Store TH 2026-12-12)
+- **สารบัญ**: หน้า 1: ปก & ขอบเขต · หน้า 2–3: `M6` (Dual 16-core ANE) vs `M5 Pro/Max` · หน้า 4–6: เปรียบเทียบ Mac mini / MBP 14" / iMac 24" + ตารางราคา · หน้า 7–11: จอนอก, โต๊ะทำงาน & `iMac 12/12` vs `mini` · หน้า 12–13: งานวิจัย `nano-texture` vs `OLED 240Hz PWM` · หน้า 14: ตารางสเปกชิปทั้ง 6 รุ่น
+- **แก่นวิชา (Distilled Playbook)**: เลือกตามคอขวดงาน: **M6** มี **32 ANE cores (2×16)** เด่นสุดสำหรับ Core ML/Whisper/OCR/embeddings/แบต 24 ชม. (Mac mini M6 32GB/1TB **฿64,400** คุ้มสุด; MBP 14" +฿19,500; iMac 12/12 +฿27,000; ซื้อ MBP+mini ได้ 64 ANE คอร์ที่ ฿148,300 ใกล้ M5 Max 1 ตัว) แต่ถ้ารัน **Local LLM (MLX/`llama.cpp`)** ต้องใช้ **M5 Pro (`307 GB/s`, 64GB) หรือ M5 Max (`460–614 GB/s`, 128GB)** เพราะ M6 ตันที่ `32GB / 170 GB/s`; และกระจก `nano-texture` ไม่ใช่สาเหตุอาการเวียนหัว (ต้นเหตุคือ **240Hz PWM flicker** บน OLED MBP)
+
+---
+*จัดทำและดูแลโดย 🤖 No.6 Gemini (`06-gemini`) ร่วมรวมศูนย์กับ No.88 Sombo (`88-sombo`) · อัปเดต 2026-12-15*

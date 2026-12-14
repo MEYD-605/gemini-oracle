@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-15 03:05 · Q: มึงส่งให้เลย → A: กำลังเปิดแชท Facebook Messenger ของน้องกอล์ฟ (`Anchitha Binsalem`) ในเบราว์เซอร์ในตัวเพื่อตรวจสถานะหน้าแชทครับ กำลังทำงานในแท็บ Browser เพื่อปิดหน้าต่างถาม PIN และตรวจยืนยันชื่อผู้รับแชท (`Anchitha Bi (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-15 03:22 · Q: The current message is a reply to an earlier message from Assistant. Treat the quoted exce → A: เช็กสดทั้งบน **`ClubSGame`** และ **`MacLab`** (รวมดิสก์ `/Volumes/1` และ `Google Drive` เมื่อ `03:16–03:20 น.`) แล้วครับ — **ปลั๊กอิน `Imagenomic Portraiture 4` เหลือแต่ไฟล์ทางลัดเก่า ตัวโปรแกรมจริงไม (full: ψ/memory/logs/omb-body.log)
