@@ -13,3 +13,13 @@ dist/
 __pycache__/
 *.py[cod]
 *$py.class
+
+# Public-repo safety guard (No.1 2026-12-15): keep subscriber PDFs, cross-seat transcripts & runtime logs local-only
+ψ/learn/pnat-books/
+ψ/learn/pnat-line-tools/
+ψ/learn/**/*.pdf
+ψ/inbox/handoff/*omb-autocompact-handoff.md
+ψ/daily-intel.log
+ψ/memory/logs/
+.agents/skills/
+*.bak*
