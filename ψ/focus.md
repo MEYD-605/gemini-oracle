@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-15 14:42 · Q: บันทึกไว้มีประโยชน์มากเดี๋ยวค่อยทำให้ดีขึ้นอีก → A: บันทึกสูตร `--mode aftershoot-ai` กฎแบ่งชุดเรนเดอร์ `40` รูปบนเครื่องเกม และผลวัดอ้างอิงเทียบแค็ตตาล็อก `440` รูปเข้าทักษะมาตรฐานของทีม ความจำกลาง คลังความรู้สภา และสมองร่วมครบเรียบร้อยแล้วครับ โดยไม่ (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-15 22:00 · Q: Context from OpenMausBot updated since this conversation started; it replaces any earlier  → A: **ยังเข้าไม่ได้ครับพี่โบ** — ลองยิงเช็กซ้ำทั้งจาก `MacLab` และ `Clubsmini` แล้ว เครื่อง `100.82.205.72` ยังปฏิเสธการเชื่อมต่อที่พอร์ต `22` (SSH) และ `5900` (แชร์จอ) อยู่ครับ (มีแค่พอร์ต `5000/7000` ที (full: ψ/memory/logs/omb-body.log)
