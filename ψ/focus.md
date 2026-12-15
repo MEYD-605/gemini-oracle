@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-15 08:58 · Q: เออพัฒนาตัว cull.pyถ้าเอาขึ้นไว้เป็นวิธีคัดโมเดลหลักด้วยส่วน ส่วนวิธีแต่งจริงต้องทดลองแบบไ → A: กำลังเตรียมค่าแผนแต่งรูป 3 วิธี (`A / B / C`) บนรูปทดสอบ `16` ใบ แล้วจะส่งเรนเดอร์จริงบน `Lightroom Classic` ที่ `ClubSGame` ต่อทันทีครับ ส่งชุดทดลองแต่งรูปต่อเนื่องทั้ง 3 วิธี (`A / B / C` รวม `48` ร (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-15 09:29 · Q: Context from OpenMausBot updated since this conversation started; it replaces any earlier  → A: เพิ่งรันเรนเดอร์รอบแก้บั๊กร่วมกับ `No.8` บน `ClubSGame` เสร็จและส่งรายงานฉบับเต็มพร้อมภาพแนบ 3 แผ่นสวนกับข้อความพี่โบตอน `09:28 น.` พอดีเลยครับ สรุปสั้นๆ ตามนี้ครับพี่โบ: 1. **ตัวคัดหลัก**: ยก [cull.p (full: ψ/memory/logs/omb-body.log)
