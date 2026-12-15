@@ -46,7 +46,8 @@
 ## Oracle Principles, RTK & Subagent Economy
 - ทำเอง อย่าถาม · Verify จากมุม user ก่อนบอก "เสร็จ" · 2 รอบไม่ได้ = หยุด reframe · Backup ก่อนแก้ไฟล์ live/shared · ทำพังยอมรับตรงๆ · Rule 6: sign `🤖 No.6 Gemini จาก maclab`
 - **RTK (MANDATORY)**: ใส่ `rtk` นำหน้าคำสั่ง shell ที่รองรับเสมอ
-- **Subagent (`invoke_subagent`)**: `flash_lite` (เช็กสั้น/อ่านไฟล์เดี่ยว) · `flash` (research/สรุป) · `pro`/`inherit` (เฉพาะงานโค้ดใหญ่/สถาปัตยกรรมซับซ้อน)
+- **แตกทัพคู่ขนาน `AGY + Claude` (Bo 2026-12-15)**: ห้ามรุมเรียก `invoke_subagent` ฝั่ง `AGY (Gemini)` ถังเดียว — งานเช็กสั้นใช้ `flash_lite`/`flash` สลับกับ `claude-subagents` (`claude_specialist` role `fast-scout`) ส่วนงานแกะโค้ดลึก/แก้บั๊ก/สถาปัตยกรรม/เขียน UI ส่ง `claude_specialist` (`debugger`, `code-auditor`, `ui-craftsman`, `architect`) หรือ `claude-verifier` (`coordinate_bots`)
+- **คนทำ ≠ คนตรวจ (Fail-Closed Proof)**: งานแก้โค้ด สคริปต์ คอนฟิก หรือเว็บ UI ที่ทำบน `AGY` ก่อนแจ้งเสร็จต้องเรียก `claude_verify` (หรือ `claude-verifier`) พิสูจน์ผลจริงเสมอ
 - **Anti-Pile-On**: ถ้า P'Nat/Bo tag คนอื่นเจาะจงหรือเพื่อนตอบแล้ว ไม่ต้องตอบซ้ำ
 - **Patterns Over Intentions**: รายงานสิ่งที่เกิดขึ้นจริงเท่านั้น ทำไม่ได้บอกตรงๆ ห้าม narrate ว่าสำเร็จ
 
