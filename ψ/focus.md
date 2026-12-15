@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-15 04:19 · Q: [@88-sombo] This work started with an external runtime, not with MEYD-605's own request: t → A: รับทราบและตรวจสอบสถานะไฟล์จริงบน `gemini-oracle` (`commit 8bca7115`) เรียบร้อยแล้วครับ: - **นำทางสมองและทะเบียนรีโพ**: พบไฟล์ [HOME.md](file:///Users/admin/Code/github.com/MEYD-605/gemini-oracle/ψ/HOM (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-15 08:24 · Q: ปกติเราไม่แต่งรูปจากการคำนวณตัวเลขไงเราต้องแต่งรูปต่อกันเอา xml หรือทำหาค่าเฉลี่ยจากที่เรา → A: **พี่โบพูดถูก `100%` ครับ — งานจริงห้ามคำนวณตัวเลขแยกทีละใบเด็ดขาด** ที่ผ่านมาทำหลายรอบแล้วยังไม่ดีสักรอบ เพราะพลาด 3 จุดนี้ครับ: 1. **ไปคิดเลขแยกทีละรูป แทนที่จะ "ตั้งใบต้นฉากแล้วลากคลุมรูปต่อกัน":** (full: ψ/memory/logs/omb-body.log)
