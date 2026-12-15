@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-15 12:05 · Q: [@08-agy-nano2] Observed by the harness: 67 tool calls (66 ok), 1 tool error, outward acti → A: บัดดี้ `No.8` ตรวจชุดงานศพเดิมของ `No.4` และวัดสปีด LAN (`192.168.1.193` เร็วกว่า Tailscale `2.3x`) กลับมาครบแล้วครับ — สรุปจับภาพเสียที่ยังหลุดในชุด `189` รูปของ `No.4` ได้เพิ่มเป็น **`21` ใบ** (รวมค (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-15 12:25 · Q: ถ้ามึงปรับสีให้มันสมให้มันครบมิติมาได้มันก็จะสวยมากจริงๆมันต้องมีตัวทำโมเดลออโต้ต้องรู้จริ → A: กำลังแกะและทดสอบโมเดลแต่งสีอัตโนมัติของ `Aftershoot` (`My Style 1`) บนไฟล์ `.ARW` จริงของงานนี้เทียบกับค่าจากแค็ตตาล็อก Lightroom ของพี่โบครับ รอผลประมวลผลอีกครู่เดียวครับ (full: ψ/memory/logs/omb-body.log)
