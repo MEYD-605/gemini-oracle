@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-15 04:19 · Q: [@88-sombo] This work started with an external runtime, not with MEYD-605's own request: t → A: รับทราบและตรวจสอบสถานะไฟล์จริงบน `gemini-oracle` (`commit 8bca7115`) เรียบร้อยแล้วครับ: - **นำทางสมองและทะเบียนรีโพ**: พบไฟล์ [HOME.md](file:///Users/admin/Code/github.com/MEYD-605/gemini-oracle/ψ/HOM (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-15 09:29 · Q: Context from OpenMausBot updated since this conversation started; it replaces any earlier  → A: เพิ่งรันเรนเดอร์รอบแก้บั๊กร่วมกับ `No.8` บน `ClubSGame` เสร็จและส่งรายงานฉบับเต็มพร้อมภาพแนบ 3 แผ่นสวนกับข้อความพี่โบตอน `09:28 น.` พอดีเลยครับ สรุปสั้นๆ ตามนี้ครับพี่โบ: 1. **ตัวคัดหลัก**: ยก [cull.p (full: ψ/memory/logs/omb-body.log)
