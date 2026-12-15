@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-16 00:28 · Q: Bud no.4 ไป แล้วเขาต้อง full awakenไหม ตั้งค่าให้เรียบร้อยให้ เครื่อง mac เปิดมาแล้วพร้อมท → A: ดำเนินการครบทั้ง **Bud `04-mimo`**, **ตั้งค่าเปิด-ปิด/พับฝาให้ `OpenMausBot` พร้อมทำงานตลอด**, และ **อัปเกรด `GM tots` ให้เก่งเทียบเท่า `clubsmini` (`gmlab`)** เรียบร้อยพร้อมใช้งานแล้วครับพี่โบ > ⚠️ * (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-16 00:44 · Q: เอา API open code เข้าใน router ของ maclab เราด้วยแล้วเพิ่มมาให้agent ทุกตัวด้วย → A: เอา API **OpenCode Go** เข้าระบบ **`9router` ของ MacLab** (`127.0.0.1:20128`) ในชื่อ **`fleet-opencode-go`** (พรีฟิกซ์ **`ocg/*`**) และเพิ่มรายการโมเดลทั้ง **27 รุ่นที่เทสต์ผ่านจริง** ให้เอเจนต์ทุกบ้า (full: ψ/memory/logs/omb-body.log)
