@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-15 13:59 · Q:  → A: กำลังสร้างสูตรปรับแสงสีจากโมเดล AI `Aftershoot My Style 1` เพื่อเรนเดอร์ชุดคัด 168 รูปใหม่ให้สว่างสมดุลครบมิติ พร้อมจัดเก็บขึ้น NAS และส่งลิงก์ Google Drive ใหม่ให้ภายในราว 15–20 นาทีครับ สร้างสคริปต์ (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-15 14:33 · Q:  → A: กำลังสร้างสูตรปรับแสงสีจากโมเดล AI `Aftershoot My Style 1` เพื่อเรนเดอร์ชุดคัด 168 รูปใหม่ให้สว่างสมดุลครบมิติ พร้อมจัดเก็บขึ้น NAS และส่งลิงก์ Google Drive ใหม่ให้ภายในราว 15–20 นาทีครับ สร้างสคริปต์ (full: ψ/memory/logs/omb-body.log)
