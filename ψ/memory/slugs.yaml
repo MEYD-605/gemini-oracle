@@ -1,0 +1,81 @@
+# Canonical /learn Slugs Registry — gemini-oracle (06-gemini)
+# Auto-generated from ψ/learn/.origins and ψ/learn/ on 2026-12-15 (Total: 13 entries)
+version: 1
+updated: 2026-12-15
+central_hub: /Users/admin/Code/github.com/MEYD-605/sombo-oracle/ψ/memory/slugs.yaml
+slugs:
+  awesome-short-drama-skills:
+    repo: UnderleveledBuilder/awesome-short-drama-skills
+    learn_dir: ψ/learn/UnderleveledBuilder/awesome-short-drama-skills
+    source_dir: /Users/admin/Code/github.com/UnderleveledBuilder/awesome-short-drama-skills
+    hub: ψ/learn/UnderleveledBuilder/awesome-short-drama-skills/awesome-short-drama-skills.md
+    source: learn-dir
+  claude-discord-channel:
+    repo: Soul-Brews-Studio/claude-discord-channel
+    learn_dir: ψ/learn/Soul-Brews-Studio/claude-discord-channel
+    source_dir: /Users/admin/.no6-home/ghq/github.com/Soul-Brews-Studio/claude-discord-channel
+    hub: ψ/learn/Soul-Brews-Studio/claude-discord-channel/claude-discord-channel.md
+    source: learn-dir
+  cleanyourtv:
+    repo: Gathin23/cleanyourtv
+    learn_dir: ψ/learn/Gathin23/cleanyourtv
+    source_dir: /Users/admin/Code/github.com/Gathin23/cleanyourtv
+    hub: ψ/learn/Gathin23/cleanyourtv/cleanyourtv.md
+    source: learn-dir
+  esp-webrtc-solution:
+    repo: espressif/esp-webrtc-solution
+    learn_dir: ψ/learn/espressif/esp-webrtc-solution
+    hub: ψ/learn/espressif/esp-webrtc-solution/esp-webrtc-solution.md
+    source: learn-dir
+  global-economic-background-ep61:
+    repo: the-secret-sauce/global-economic-background-ep61
+    learn_dir: ψ/learn/the-secret-sauce/global-economic-background-ep61
+    hub: ψ/learn/the-secret-sauce/global-economic-background-ep61/global-economic-background-ep61.md
+    source: learn-dir
+  ha-fusion:
+    repo: knowald/ha-fusion
+    learn_dir: ψ/learn/knowald/ha-fusion
+    source_dir: /Users/admin/Code/github.com/knowald/ha-fusion
+    hub: ψ/learn/knowald/ha-fusion/ha-fusion.md
+    source: learn-dir
+  huobao-drama:
+    repo: chatfire-AI/huobao-drama
+    learn_dir: ψ/learn/chatfire-AI/huobao-drama
+    source_dir: /Users/admin/Code/github.com/chatfire-AI/huobao-drama
+    hub: ψ/learn/chatfire-AI/huobao-drama/huobao-drama.md
+    source: learn-dir
+  jellyfish:
+    repo: Forget-C/Jellyfish
+    learn_dir: ψ/learn/Forget-C/Jellyfish
+    source_dir: /Users/admin/Code/github.com/Forget-C/Jellyfish
+    hub: ψ/learn/Forget-C/Jellyfish/Jellyfish.md
+    source: learn-dir
+  landing-oracle:
+    repo: Oracle-Landing/landing-oracle
+    learn_dir: ψ/learn/Oracle-Landing/landing-oracle
+    hub: ψ/learn/Oracle-Landing/landing-oracle/landing-oracle.md
+    source: learn-dir
+  openmausbot:
+    repo: milind-soni/OpenMausBot
+    learn_dir: ψ/learn/milind-soni/OpenMausBot
+    source_dir: /Users/admin/Code/github.com/milind-soni/OpenMausBot
+    hub: ψ/learn/milind-soni/OpenMausBot/OpenMausBot.md
+    source: learn-dir
+  relic4-scan:
+    repo: Soul-Brews-Studio/relic4-scan
+    learn_dir: ψ/learn/Soul-Brews-Studio/relic4-scan
+    source_dir: /Users/admin/Code/github.com/Soul-Brews-Studio/relic4-scan
+    hub: ψ/learn/Soul-Brews-Studio/relic4-scan/relic4-scan.md
+    source: learn-dir
+  t3code:
+    repo: pingdotgg/t3code
+    learn_dir: ψ/learn/pingdotgg/t3code
+    source_dir: /Users/admin/Code/github.com/pingdotgg/t3code
+    hub: ψ/learn/pingdotgg/t3code/repo.md
+    source: learn-dir
+  toonflow-app:
+    repo: HBAI-Ltd/Toonflow-app
+    learn_dir: ψ/learn/HBAI-Ltd/Toonflow-app
+    source_dir: /Users/admin/Code/github.com/HBAI-Ltd/Toonflow-app
+    hub: ψ/learn/HBAI-Ltd/Toonflow-app/Toonflow-app.md
+    source: learn-dir

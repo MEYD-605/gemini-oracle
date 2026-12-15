@@ -1,10 +1,11 @@
-# FOCUS — 2026-12-15 02:15 +07 (No.6 Gemini · Orchestrator Neon on MacLab)
+# FOCUS — 2026-12-15 02:45 +07 (No.6 Gemini · Co-Commander & Orchestrator Neon on MacLab)
 
 ## Current State (2026-12-15)
 - **STATE**: active
+- **AUTHORITY (Bo 2026-12-15 02:31)**: มีอำนาจสั่งงาน **HAOS** (`haos` MCP, `:8123`, `:8099`, `:1883`) และสั่งการ/ลงมือข้ามเครื่อง (`ClubSGame`, `Clubsmini`, `Clubs8T`, `Flip5`, `RDDA`, `MacLab`) + บอทข้ามแผนก เทียบเท่า `01-lord-knight` (อัปเดต OMB `soul`, `GEMINI.md`, `CLAUDE.md`, `sandboxes/06-gemini/.mcp.json` แล้ว)
 - **MODEL**: `agy / gemini-pro-orchestrator-neon` (Orchestrator Neon · `agy 1.5.30`) on OpenMausBot `v0.1.206` (`:8799`)
 - **3-Machine Architecture**: `MacLab` HQ (`100.83.0.1`), `ClubSGame` (`100.84.136.126` Standalone OMB), `Clubsmini` (`100.81.11.41` Standalone OMB)
-- **Active**: `pnat-books` 98 เล่ม (`16,045` หน้า), Setup & Tutorial Blueprint ของ `ClubsMini`, Facebook profile (`508e38f8`, `Sujit Manitayakul`) + `facebook-mcp` wired
+- **Active**: `pnat-books` 98 เล่ม (`16,045` หน้า), Setup & Tutorial Blueprint ของ `ClubsMini`, `lr-cli` Headless on `ClubSGame`, Facebook profile (`508e38f8`, `Sujit Manitayakul`) + `facebook-mcp` wired
 
 ---
 
@@ -26,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-15 02:30 · Q: มึงพัฒนาให้มันเป็นเฮดเรท เพิ่มด้วย100% เลย ใช้ anything craft ช่วย ก็ได้นะลองดูก่อนแล้วกัน → A: กำลังเริ่มขั้นตอนที่ 1: ใช้ `craft-anything-cli` โหมดเจาะลึกตรวจโครงสร้างภายในไฟล์ `Lightroom.exe` เพื่อตรวจสอบธงการทำงานแบบ headless และการคืนค่าโปรเซสตอนปิดโปรแกรมครับ กำลังรัน `craft-anything-cli`  (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-15 04:19 · Q: [@88-sombo] This work started with an external runtime, not with MEYD-605's own request: t → A: รับทราบและตรวจสอบสถานะไฟล์จริงบน `gemini-oracle` (`commit 8bca7115`) เรียบร้อยแล้วครับ: - **นำทางสมองและทะเบียนรีโพ**: พบไฟล์ [HOME.md](file:///Users/admin/Code/github.com/MEYD-605/gemini-oracle/ψ/HOM (full: ψ/memory/logs/omb-body.log)
