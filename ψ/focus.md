@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-15 22:00 · Q: Context from OpenMausBot updated since this conversation started; it replaces any earlier  → A: **ยังเข้าไม่ได้ครับพี่โบ** — ลองยิงเช็กซ้ำทั้งจาก `MacLab` และ `Clubsmini` แล้ว เครื่อง `100.82.205.72` ยังปฏิเสธการเชื่อมต่อที่พอร์ต `22` (SSH) และ `5900` (แชร์จอ) อยู่ครับ (มีแค่พอร์ต `5000/7000` ที (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-15 22:36 · Q: ลงให้เรียบร้อยเลยแล้วก็เอาข้อมูลมาปลุก agent ให้เขาใช้ชื่อว่า GM tots → A: กำลังเริ่มติดตั้งชุดระบบทั้งหมดและปลุก **`GM tots`** บนเครื่องพี่ทศพรให้ครบพร้อมใช้งานภายในราว 3–5 นาทีครับ ตอนนี้เริ่มขั้นแรกด้วยการวางโครงสร้างโฟลเดอร์และติดตั้ง `Node.js 24`, `Bun`, `codex`, `antig (full: ψ/memory/logs/omb-body.log)
