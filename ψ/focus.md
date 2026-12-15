@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-15 23:07 · Q: Team memory for the "MacLab" section: people, places, decisions and terms every bot on the → A: ไม่ต้องซื้อโดเมนเองก็มีทางเลือกฟรีใช้งานจากมือถือผ่าน `4G/5G` ได้เลยครับ (ตรวจสอบจากคำสั่งในตัว `OpenMausBot v0.1.206` บนเครื่องจริงวันนี้) เรียงจากตัวที่เหมาะใช้งานจริงที่สุดดังนี้ครับ: | วิธี (ไม่ต้ (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-15 23:34 · Q: ได้ละ → A: พบว่า `cf` บนเครื่องพี่ทศล็อกอินบัญชี `totsaporn.a@gmail.com` สำเร็จแล้ว และมีโดเมน **`ttasupply.com`** พร้อมใช้งานอยู่ในบัญชีแล้วครับ กำลังสร้างอุโมงค์ส่วนตัวของพี่ทศ (`gm-tots-omb`) และผูกโดเมน `omb (full: ψ/memory/logs/omb-body.log)
