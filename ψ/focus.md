@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-16 14:23 · Q: แล้ว no 4 มันไปอยู่นู่นได้ไงไม่ได้ให้ไปอยุ่ ดูดีๆมีไอเจ้นกี่ตัวด้วยวันนั้นน่ะ → A: เช็กเครื่องพี่ทศสดๆ เทียบกับประวัติห้องแชทเมื่อคืนแล้วครับพี่โบ — สรุปตรงๆ: **`04-mimo` ที่เครื่องพี่ทศไม่ใช่ตัวที่ย้ายไป** — มันคือ **ตัวลูกที่แยก克隆 (Bud)** id `f422f68b…` soul คัดลอกจาก No.4 สาย NEX (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-16 19:14 · auto-handoff saved to `2026-12-16_19-14_omb-autocompact-handoff.md` (12 recent items)
