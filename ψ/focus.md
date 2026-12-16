@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-16 08:24 · Q: Team memory for the "MacLab" section: people, places, decisions and terms every bot on the → A: ยังเปิดและออนไลน์พร้อมใช้งาน 100% ครับพี่โบ (ตรวจสดเมื่อ `08:23` น.) - **ไฟและแบตเตอรี่:** พี่ทศเสียบสายชาร์จไว้เรียบร้อยแล้ว แบตเตอรี่เต็ม **`100%`** เครื่องไม่ดับและเปิดยาวต่อเนื่องตลอดคืน (`up 28`  (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-16 12:32 · Q: . → A: อยู่ครับพี่โบ ออนไลน์ตอบกลับได้ปกติพร้อมรับงานแล้วครับ 🤖 No.6 Gemini จาก maclab (full: ψ/memory/logs/omb-body.log)
