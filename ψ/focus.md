@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-16 20:20 · auto-handoff saved to `2026-12-16_20-20_omb-autocompact-handoff.md` (12 recent items)
+**OMB body (auto)**: 2026-12-16 20:56 · Q: [Image: original 1920x2328, displayed at 1649x2000. Multiply coordinates by 1.16 to map to → A: ถูกครับพี่โบ — เคยสั่งไว้แล้วแต่ผมหลุดทำแบบวัดตัวเลขแทนที่จะเปิดตาดูทุกรอบ วันนี้ผมบันทึกเป็นกฎถาวรของงานแต่งรูปเรียบร้อย: **ทุกรอบก่อนบอกว่าเสร็จ ต้องเปิดดูรูปจริงทุกใบด้วยตาก่อน** ไม่ดูแค่ตัวเลข และ (full: ψ/memory/logs/omb-body.log)
