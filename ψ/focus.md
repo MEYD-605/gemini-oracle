@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-17 12:23 · Q: [@gmlab] This work started with an external runtime, not with MEYD-605's own request: the  → A: รับทราบผลสมบูรณ์จาก `gmlab` ครับ — บอทฝั่ง **ClubsMini** สลับโมเดลครบทั้ง 3 ตัวเรียบร้อยแล้ว: - ✅ **`gmlab`** → `claude-9router / ocg/deepseek-v4.1-flash` - ✅ **`joker`** → `claude-9router / ocg/deeps (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-17 13:29 · Q: ดูดีภาพตรงไหนแล้วทำอีกรอบนึงบอกแล้วให้พัฒนาให้ดีขึ้นมันจะให้แย่ลง → A: รับทราบครับพี่โบ — กำลังเทสเรนเดอร์ตัวอย่าง **6 ใบข้ามทุกโซน** (`#37`, `#43`, `#58`, `#148`, `#234`, `#292`) บนเครื่องเกม (ใช้เวลา ~1–2 นาที) เพื่อเปิดดูเทียบกับ v4 ด้วยตาจริงให้ชัวร์ก่อนรันทั้งชุดครั (full: ψ/memory/logs/omb-body.log)
