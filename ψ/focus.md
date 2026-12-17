@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-17 22:50 · Q: เลนส์พี่โมใช้ต่างจากเรานะเลสน์เขาจะติดขอบมืดหน่อยแก้ด้วย → A: เจอไฟล์แล้วครับพี่โบ: **`/Volumes/1/17.12.69 Jackky MOU/`** มี **`349` ไฟล์ `.ARW`** (`Sony A7 III` + `FE 50mm F1.8`) — กำลังเช็กข้อมูลเลนส์ทั้งหมดและวิธีแก้ขอบมืดใน preset ก่อนลงมือคัดและแต่งครับ 🤖 N (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-18 00:12 · Q: Team memory for the "MacLab" section: people, places, decisions and terms every bot on the → A: รับทราบครับพี่โบ — กำลังสแกนหาใบที่สว่างเวอร์/มืด/สีเพี้ยนในชุด 310 รูปและเปิดดูเทียบของจริงเพื่อเช็กสาเหตุให้ชัดครับ 🤖 No.6 Gemini จาก maclab (full: ψ/memory/logs/omb-body.log)
