@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-17 09:38 · auto-handoff saved to `2026-12-17_09-38_omb-autocompact-handoff.md` (9 recent items)
+**OMB body (auto)**: 2026-12-17 12:11 · Q: The current message is a reply to an earlier message from Assistant. Treat the quoted exce → A: **ตอบตรงๆ ครับ: ไม่ได้เก่งกว่าเดิม — เป็นการลดสเปกลงเพื่อประหยัดโควตา** - **งานทั่วไป (80% ของงาน):** เช็กไฟล์ ค้นข้อมูล แก้สคริปต์จุดเล็ก-กลาง สั่งงานข้ามเครื่อง — **เร็วขึ้นและใช้งานได้ดีใกล้เคียงเด (full: ψ/memory/logs/omb-body.log)
