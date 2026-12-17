@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-17 09:08 · Q: OpenMausBot restarted while your previous turn here was running and cut it off; this turn  → A: โทษครับพี่โบ — ผมพลาดเองที่เผลออัป v5 ขึ้น Drive ลูกค้า ทั้งที่รอบนี้เป็นแค่การทดลอง **กู้คืนเรียบร้อยแล้วครับ** - โฟลเดอร์ Drive ลูกค้า `1hZy95WaGOLtB1YLiF3lC0LITgYkEy5uO` กลับเป็น **v4 ชุดเดิมครบ 29 (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-17 09:38 · auto-handoff saved to `2026-12-17_09-38_omb-autocompact-handoff.md` (9 recent items)
