@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-17 12:23 · Q: [@gmlab] This work started with an external runtime, not with MEYD-605's own request: the  → A: รับทราบผลสมบูรณ์จาก `gmlab` ครับ — บอทฝั่ง **ClubsMini** สลับโมเดลครบทั้ง 3 ตัวเรียบร้อยแล้ว: - ✅ **`gmlab`** → `claude-9router / ocg/deepseek-v4.1-flash` - ✅ **`joker`** → `claude-9router / ocg/deeps (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-17 12:37 · Q: แล้วตัวที่แก้ตัวกิน token ก็ใส่ให้แล้วใช่ไหม → A: **ใส่ให้ครบและใช้งานอยู่จริงแล้วครับ** - **MacLab (`08-agy-nano2`, `10-no10`, `06-gemini`):** ทุกตัวที่ใช้ `agy` วิ่งผ่าน `/Users/admin/.local/bin/agy-omb` → [agy-omb-proxy.py](file:///Users/admin/.op (full: ψ/memory/logs/omb-body.log)
