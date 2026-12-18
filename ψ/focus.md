@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-18 15:30 · Q: ระหว่าง 2 เครื่องนี้ความเร็วต่างกันเยอะไหมเทียบมาด้วยไหนก็ได้แล้วแล้วก็เครื่องเหมาะกว่ากัน → A: เช็กสเปกและเวลาเรนเดอร์จริงของทั้ง 2 เครื่องเทียบให้ดูชัดๆ เลยครับ: | จุดเทียบ | `MacLab` (`iMac Pro`) | `ClubSGame` (`AYANEO FLIP DS`) | |---|---|---| | **CPU** | Intel Xeon `8C/16T` `3.20 GHz` | Ryz (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-18 15:32 · Q: Team memory for the "MacLab" section: people, places, decisions and terms every bot on the → A: เช็กชื่อโฟลเดอร์บน Google Drive สดให้แล้วครับ สะอาดเป๊ะ: **`17.12.69 Jackky MOU`** (ไม่มีคำว่า `v4/v5`, ไม่มีชื่อบอทหรือคำภายในปน และไฟล์ข้างในเป็น `Club S-1.JPG` ถึง `Club S-303.JPG` ล้วนๆ ไม่มีไฟล์ร (full: ψ/memory/logs/omb-body.log)
