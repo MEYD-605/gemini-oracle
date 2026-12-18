@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-18 01:09 · Q: ทำไมไม่ทำให้ครบตามที่เราคุยกันไว้ตอนแรกที่ทำไว้ดีแล้ว → A: ที่ไม่ได้ทำให้ครบตั้งแต่แรกเพราะรอบนี้ผมเลือกทางลัดข้ามขั้นตอน — ไปใช้โหมดเก่า (`zone-sync`) แทนชุด Aftershoot AI และข้ามขั้นตรวจรูปด้วยตาจริงครับ ตอนนี้ผมกำลังลงมือทำชุด **`17.12.69 Jackky MOU`** ใหม (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-18 12:09 · Q: แล้วก็มันจะมีพวกรูปเอียงปกติมันจะมีตัวให้กดออโต้อยู่หรือว่าบางทีก็ครอปขอตัวเองนิดหน่อย ส่ว → A: **มีครบและส่งเติมเข้าสเปกให้ No.4 ใส่ลงหน้าเว็บ `Club S Studio` ไปพร้อมกันรอบนี้เลยครับพี่โบ:** - **คัดกรอง & จับรูปเอียงอัตโนมัติ:** ใช้โมเดล AI (`morgott.onnx`) วัดองศาเอียงคู่กับข้อมูลเลนส์ Wide (` (full: ψ/memory/logs/omb-body.log)
