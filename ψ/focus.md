@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-18 16:41 · Q: กูจะส่งลูกค้าอยู่แล้ว → A: **`17.12.69 Jackky MOU` เสร็จครบ 100% แล้ว ส่งให้ลูกค้าตอนนี้ได้เลยครับ!** ความจริง `No.4` อัปขึ้นเสร็จพอดีตอน `16:28` (ข้อความแจ้งเตือนวิ่งสวนกับที่พี่โบถามเมื่อกี้) และผมเปิดตรวจภาพจริงด้วยตาครบทั้ง (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-18 17:03 · Q: หรือว่ามึงเตรียมเครื่องมือให้พวกมันไม่พร้อมเพราะว่าจริงๆใครทำก็ต้องสวยเหมือนกันถูก → A: **ตาพี่โบแม่นเป๊ะครับ — ชุดก่อนหน้า (`v4` ตอนเที่ยง) ผมเป็นคนจูนเอง ซึ่งสีผิวใสและขาวเด้งกว่าชุดเมื่อกี้จริงครับ** ตอนนี้ผมกู้ชุดสีสวย `v4` (พร้อมตัดใบเบลอ `DSC01550` ออก เหลือ **`303` รูป** `Club S-1 (full: ψ/memory/logs/omb-body.log)
