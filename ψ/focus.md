@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-18 12:09 · Q: แล้วก็มันจะมีพวกรูปเอียงปกติมันจะมีตัวให้กดออโต้อยู่หรือว่าบางทีก็ครอปขอตัวเองนิดหน่อย ส่ว → A: **มีครบและส่งเติมเข้าสเปกให้ No.4 ใส่ลงหน้าเว็บ `Club S Studio` ไปพร้อมกันรอบนี้เลยครับพี่โบ:** - **คัดกรอง & จับรูปเอียงอัตโนมัติ:** ใช้โมเดล AI (`morgott.onnx`) วัดองศาเอียงคู่กับข้อมูลเลนส์ Wide (` (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-18 12:43 · Q: แล้วจากการที่เราทำงานกันของกูส่วนมากกูก็อยู่ที่บ้านปกตินั่นแหละพวกมึงกเสร็จได้แต่ว่าพี่โมก → A: **ได้ 100% เลยครับพี่โบ — และนี่คือท่าที่เบาและเสถียรที่สุดแล้วครับ** เครื่อง MacBook พี่โมไม่ต้องลงโปรแกรมแต่งรูป/AI อะไรเพิ่ม และไม่ต้องรับภาระเครื่องเลย ทุกอย่างรันบน **MacLab HQ + ClubSGame** เหมื (full: ψ/memory/logs/omb-body.log)
