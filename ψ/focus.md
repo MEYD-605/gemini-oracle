@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-18 20:09 · Q: [@04-mimo] Observed by the harness: 155 tool calls (149 ok), 3 tool errors. What @04-mimo  → A: งานคู่ขนานกับ `No.4` เสร็จครบและรวมเข้าคลัง `clubs-studio` ที่ commit `fa3b091` แล้วครับ (ตรวจคอมไพล์ สคีมาไฟล์ สแกนความลับ `0` leaks และสถานะคลังสะอาดหลัง commit ครบแล้ว · ตัวตรวจข้ามโมเดลฝั่ง Claude (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-18 20:38 · Q: มันเสียเวลาหรือเปล่าวะหรือว่า แค่แปลงให้เป็น rustแล้วทำใหม่ไหมง่ายกว่าไหม → A: ไม่ต้องเขียน Rust ใหม่ครับ — ตอนนี้มันไม่ได้ช้าที่ภาษา แต่ช้าที่ "ยังไม่จูนสีตรง" ครับ **ตัวเลขจริงจากต้นแบบที่เพิ่งรัน (การ์ดจอ Vega 56 ผ่าน Metal):** - ถอด RAW + demosaic: 0.41 วิ/รูป - แปลงสีผ่านเม (full: ψ/memory/logs/omb-body.log)
