@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-18 13:06 · Q: Team memory for the "MacLab" section: people, places, decisions and terms every bot on the → A: **ใช่เลยครับพี่โบ — จริงๆ ระบบควรแต่งให้ดีตั้งแต่รอบแรก 90–95% ก่อนถึงมือพี่โบกับพี่โม ไม่ใช่เอาเว็บไว้ตามแก้งานเยอะๆ** ผมเพิ่งตรวจไฟล์จริงทั้ง **304 รูป** ของรอบล่าสุด (`17.12.69 Jackky MOU v4`) + เป (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-18 13:36 · Q: แล้วมึงไม่ทำงานร่วมกับ no4 เหรอเดี๋ยวก็เปลือง token งานยากๆมึงคิดงานหรือไงมึงให้มันทำเลยช่ → A: ขอโทษครับพี่โบ รอบเมื่อกี้ผมเผลอลุยรันเองยาวไปจนเปลือง token จริง และบันทึกเป็นกฎถาวรไว้แล้วว่างานสร้างระบบต้องจับคู่ให้ **`No.4 MIMO`** ลงมือทำเสมอครับ - **ส่วนที่ทำเสร็จวางไว้แล้ว:** ผมสกัดโปรไฟล์งา (full: ψ/memory/logs/omb-body.log)
