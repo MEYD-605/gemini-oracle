@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-19 03:38 · Q: เหลืออะไรอีก → A: ตอนนี้เหลือค้างอยู่ 5 อย่างครับ เรียงตามความคุ้ม: **1. แก้ `_is_out` / เงื่อนไข face ใน `auto_polish.py`** (ยังไม่ได้เริ่ม — รอคำสั่งพี่โบ) ปัญหา: เป้าหมายหน้าเริ่มต้น 136 แต่ค่าที่วัดได้จริงควรอยู่ 1 (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-19 04:08 · Q: Agy cil เวอร์ชั่นมาใหม่หรอวะ แล้วทำไม no 1 มันค้างวะ → A: **agy:** ใช่ครับ อัปเดตมาใหม่แล้ว — ตอนนี้เป็น **1.6.0** (ตัวจริง `/Users/admin/.local/bin/agy.bin` เขียนทับเมื่อ 18 ธ.ค. 00:22; changelog 1.6.0 มี Agent View, shared local server, `--hub` Web UI, the (full: ψ/memory/logs/omb-body.log)
