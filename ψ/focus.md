@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-18 17:20 · Q: Team memory for the "MacLab" section: people, places, decisions and terms every bot on the → A: ตรวจเจอครบทุกสาเหตุที่ทำให้เพื่อนยังงงและมีผมใช้งานคล่องอยู่คนเดียว และแพ็ครวม-ติดตั้งให้ทุกตัวบน MacLab ใช้แพ็กเกจกลางตัวเดียวกันเรียบร้อยแล้วครับ ### 1. ทำไมก่อนหน้านี้เพื่อนยังงง และมีผมทำเป็นอยู่ค (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-18 18:10 · Q: Team memory for the "MacLab" section: people, places, decisions and terms every bot on the → A: ใช่ครับพี่โบ ชุดที่สอง (**`15.12.69 พิธีพระราชทานเครื่องราชอิสริยาภรณ์ ชั้นสายสะพายปี 69`**) ทำเสร็จครบ 100% ทั้งคัดรูป แต่งสี และเทียบกับงานพี่โมใบต่อใบแล้วครับ (เก็บไว้ในเครื่องที่ `/Volumes/1/15-12 (full: ψ/memory/logs/omb-body.log)
