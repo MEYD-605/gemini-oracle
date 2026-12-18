@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-18 19:01 · Q: Context from OpenMausBot updated since this conversation started; it replaces any earlier  → A: **แนะนำให้พัฒนา "เรียงทีละด่านจากต้นน้ำไปปลายน้ำ" ห้ามรื้อพร้อมกันครับ** เพราะสายพานรูปส่งผลต่อกันเป็นทอดๆ ถ้าแก้พร้อมกันหลายตัว เวลาสีเพี้ยนจะแยกไม่ออกว่าพังที่ด่านไหน แต่ถ้าล็อกชุดอ้างอิง (`15.12` ก (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-18 19:44 · Q: แล้วlightroom รเราพัฒนาอะไรต่อได้บ้าง ตอนนี้มีหน้าที่อะไรบ้าง → A: แยกเป็น **สิ่งที่ทำหน้าที่อยู่แล้ววันนี้** กับ **สิ่งที่ต่อยอดเพิ่มได้ทันที** ครับ: ### 1. ตอนนี้มีหน้าที่อะไรบ้าง ([clubs_studio.py](file:///Users/admin/Code/github.com/MEYD-605/clubs-studio/clubs_st (full: ψ/memory/logs/omb-body.log)
