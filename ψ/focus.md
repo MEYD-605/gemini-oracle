@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-18 13:54 · Q: [@02-high-wizard] Observed by the harness: 0 tool calls (0 ok), 1 tool error. What @02-hig → A: **สาย 2 (`No.8 Agy Nano2`) สร้างเสร็จและเปิดออนไลน์บน `https://photo.clubsxai.com` เรียบร้อยแล้วครับพี่โบ** (ผมตรวจซ้ำแล้วทำงานจริงครบทุกจุด): - ✅ **ดึงงานเบา & ส่ง `.XMP` ผ่าน Tailscale (`สาย 2` เสร็ (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-18 14:34 · Q: เดี๋ยวกูเข้าไปดูให้ → A: ชุดใหม่ `v5 Auto-Polish` สวยนิ่งแล้วครับ แต่ **ผมเพิ่งรันชุดทดสอบ `12` รูปตัวแทน และยังไม่ได้อัปทับชุดเต็ม `304` รูปบน Google Drive ลูกค้า** *(บน Drive ยังเป็นชุด `v4` เดิมอยู่ กันพลาดไม่ไปทับลิงก์ลูก (full: ψ/memory/logs/omb-body.log)
