@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-18 12:43 · Q: แล้วจากการที่เราทำงานกันของกูส่วนมากกูก็อยู่ที่บ้านปกตินั่นแหละพวกมึงกเสร็จได้แต่ว่าพี่โมก → A: **ได้ 100% เลยครับพี่โบ — และนี่คือท่าที่เบาและเสถียรที่สุดแล้วครับ** เครื่อง MacBook พี่โมไม่ต้องลงโปรแกรมแต่งรูป/AI อะไรเพิ่ม และไม่ต้องรับภาระเครื่องเลย ทุกอย่างรันบน **MacLab HQ + ClubSGame** เหมื (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-18 13:06 · Q: Team memory for the "MacLab" section: people, places, decisions and terms every bot on the → A: **ใช่เลยครับพี่โบ — จริงๆ ระบบควรแต่งให้ดีตั้งแต่รอบแรก 90–95% ก่อนถึงมือพี่โบกับพี่โม ไม่ใช่เอาเว็บไว้ตามแก้งานเยอะๆ** ผมเพิ่งตรวจไฟล์จริงทั้ง **304 รูป** ของรอบล่าสุด (`17.12.69 Jackky MOU v4`) + เป (full: ψ/memory/logs/omb-body.log)
