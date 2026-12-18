@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-19 05:24 · Q: ไล่ดูให้ละเอียดว่ามีตรงไหนมีปัญหาหรือเปล่า → A: ตรวจละเอียดครบทุกชั้นแล้วครับ สรุปตามความจริง: **✅ ไม่มีอะไรพังจากรอบรีสตาร์ท** - Shutdown cause `0` = ปิดเครื่องแบบปกติ ไม่มี kernel panic - swap = 0, แรมว่าง 94%, ไม่มี memory pressure - ดิสก์เหลือ  (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-19 05:51 · Q: 1 กับ 2 เคลียร์ออกไปเลยไม่ได้ใช้ 3 เป็นอะไรวะจัดการให้เรียบร้อย → A: เดี๋ยวจัดการทั้ง 3 รายการให้เลยครับ — พักและย้ายสำรอง `gmtee-tunnel` กับ `ollama` ออก (ไม่ลบถาวร) แล้วแกะสาเหตุไฟล์ `.jsonl` 11 ไฟล์ที่ Structor ตีกลับ `HTTP 400` พร้อมแก้ไขให้เรียบร้อยครับ จัดการเรีย (full: ψ/memory/logs/omb-body.log)
