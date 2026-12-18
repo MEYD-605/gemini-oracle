@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-18 15:05 · Q: แต่งรูปวันที่ 15 ให้หน่อยพี่โมทำเสร็จแล้วแหละแต่ดูว่าทำเสร็จสวยกว่าแล้วดีกว่าไหมไม่รู้ว่าเ → A: เช็กของจริงบน `MacBook พี่โม` ตามรูป **`11561215/ssssss`** ให้แล้วครับ: - **ต้นขั้ว RAW อยู่ครบก่อนคัด (`257` รูป):** `DSC00674.ARW`–`DSC00948.ARW` (`5.95 GB`) ในงาน **`15.12.69 พิธีพระราชทานเครื่องรา (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-18 15:30 · Q: ระหว่าง 2 เครื่องนี้ความเร็วต่างกันเยอะไหมเทียบมาด้วยไหนก็ได้แล้วแล้วก็เครื่องเหมาะกว่ากัน → A: เช็กสเปกและเวลาเรนเดอร์จริงของทั้ง 2 เครื่องเทียบให้ดูชัดๆ เลยครับ: | จุดเทียบ | `MacLab` (`iMac Pro`) | `ClubSGame` (`AYANEO FLIP DS`) | |---|---|---| | **CPU** | Intel Xeon `8C/16T` `3.20 GHz` | Ryz (full: ψ/memory/logs/omb-body.log)
