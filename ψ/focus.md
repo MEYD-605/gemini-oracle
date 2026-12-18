@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-18 20:38 · Q: มันเสียเวลาหรือเปล่าวะหรือว่า แค่แปลงให้เป็น rustแล้วทำใหม่ไหมง่ายกว่าไหม → A: ไม่ต้องเขียน Rust ใหม่ครับ — ตอนนี้มันไม่ได้ช้าที่ภาษา แต่ช้าที่ "ยังไม่จูนสีตรง" ครับ **ตัวเลขจริงจากต้นแบบที่เพิ่งรัน (การ์ดจอ Vega 56 ผ่าน Metal):** - ถอด RAW + demosaic: 0.41 วิ/รูป - แปลงสีผ่านเม (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-18 21:13 · Q: ความร้อนมันแรงเกินไปหรือเปล่าวะลมพัดลมดังชิบหายแต่ความร้อนก็ไม่ได้สูงมากนะ [OpenMausBot: y → A: ไม่ร้อนเกินครับ — ตัวเลขสดจากเครื่องเกม: ก่อนหยุดพัดลม 4,707 RPM, ตัววัดหลัก 64°C, Tctl 79.9°C, กินไฟ 22.6 W (ตอนรัน Lightroom batch) พอหยุด LR: พัดลมลง 2,527 RPM, 64→54°C, Tctl 80→57.8°C APU Ryzen อย (full: ψ/memory/logs/omb-body.log)
