@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-18 16:13 · Q: Team memory for the "MacLab" section: people, places, decisions and terms every bot on the → A: ใกล้จบเต็มทีแล้วครับพี่โบ — ที่ใช้เวลานานขึ้นเพราะรอบเก็บแสงละเอียด (`Auto-Polish` รอบ 2) สั่งเรนเดอร์แก้แสง/ดึงม่านซ้ำให้อีก **`264` รูป** ครับ - **สถานะสดวินาทีนี้ (งาน `17.12.69`):** เรนเดอร์รอบ 2  (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-18 16:41 · Q: กูจะส่งลูกค้าอยู่แล้ว → A: **`17.12.69 Jackky MOU` เสร็จครบ 100% แล้ว ส่งให้ลูกค้าตอนนี้ได้เลยครับ!** ความจริง `No.4` อัปขึ้นเสร็จพอดีตอน `16:28` (ข้อความแจ้งเตือนวิ่งสวนกับที่พี่โบถามเมื่อกี้) และผมเปิดตรวจภาพจริงด้วยตาครบทั้ง (full: ψ/memory/logs/omb-body.log)
