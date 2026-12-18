@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-18 21:13 · Q: ความร้อนมันแรงเกินไปหรือเปล่าวะลมพัดลมดังชิบหายแต่ความร้อนก็ไม่ได้สูงมากนะ [OpenMausBot: y → A: ไม่ร้อนเกินครับ — ตัวเลขสดจากเครื่องเกม: ก่อนหยุดพัดลม 4,707 RPM, ตัววัดหลัก 64°C, Tctl 79.9°C, กินไฟ 22.6 W (ตอนรัน Lightroom batch) พอหยุด LR: พัดลมลง 2,527 RPM, 64→54°C, Tctl 80→57.8°C APU Ryzen อย (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-18 21:23 · auto-handoff saved to `2026-12-18_21-23_omb-autocompact-handoff.md` (12 recent items)
