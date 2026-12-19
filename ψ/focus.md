@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-19 13:02 · auto-handoff saved to `2026-12-19_13-02_omb-autocompact-handoff.md` (12 recent items)
+**OMB body (auto)**: 2026-12-19 13:25 · Q: [Image: original 2434x573, displayed at 2000x471. Multiply coordinates by 1.22 to map to o → A: กำลังแก้ตามที่สั่งอยู่ครับ: - **ผิว:** ทดลอง 0.50/0.38 เทียบรูปจริงแล้ว → เลือก **0.40** (จากเดิม 0.68) — รูขุมขน/Texture กลับมาธรรมชาติ ไม่ plástic เหมือนเดิม - **สี/แสงคู่รูปใกล้กัน:** วิเคราะห์คู่ร (full: ψ/memory/logs/omb-body.log)
