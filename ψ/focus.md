@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-19 10:58 · Q: ว่ารอบนี้รอบเดียวจะจบไหม → A: ใช่ครับ — **รอบนี้สั่งคำสั่งเดียวจบ** (`clubs-studio pipeline`) รันต่อเนื่องเองตั้งแต่คัด → วางแผน → Pass 1 → Auto-Polish Pass 2 → แพ็ก `Club S-1..N` → verify → overview โดยไม่ต้องสั่งซ้ำ เมื่อวานที่ต (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-19 11:38 · Q: [Wait finished: pipeline Darger Party รันจบ] ตรวจผล pipeline 18.12.69 Darger Party: อ่าน / → A: **อัปเดต 11:38 — Pass 1 เสร็จแล้ว แต่ต่อ Pass 2 ไม่ขึ้นเพราะเจอบั๊กในสคริปต์ ผมแก้แล้วรันต่อให้ทันที (Pass 1 ไม่ต้องทำใหม่)** - ✅ **Pass 1 จบ 11:36** — 494 รูปครบ: sync RAW ไปเครื่องเกม 7.6 นาที · Lig (full: ψ/memory/logs/omb-body.log)
