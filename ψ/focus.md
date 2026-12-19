@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-19 06:25 · Q: ไล่ดูความเรียบร้อยของเครื่องอีกรอบนึงแล้วก็ระบบ haos ด้วย 3 บ้านเชื่อมต่อกันปกติไหม → A: เดี๋ยวไล่ตรวจสดให้ครบทั้ง MacLab, HAOS และสายเชื่อมต่อทั้ง 3 บ้าน (MacLab · ClubSGame · ClubsMini) เลยครับ **ภาพรวมปกติครับ** — MacLab นิ่ง แรมเหลือเฟือ HAOS ออนไลน์ และทั้ง 3 บ้านเชื่อมต่อถึงกันครบทั (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-19 09:24 · auto-handoff saved to `2026-12-19_09-24_omb-autocompact-handoff.md` (12 recent items)
