@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-19 12:33 · Q: [Wait finished: อัป 494 รูป Darger Party ขึ้น Google Drive] ตรวจผลอัป Drive Darger Party:  → A: อัปครบแล้วครับ ✅ — **`18.12.69 Darger Party` ขึ้น Google Drive เรียบร้อย 494/494 รูป (724.45 MiB)** เปิดลิงก์ดูได้เลย: https://drive.google.com/drive/folders/1AKt3Kj6h4mQs3valXVoiu9r11jK_fdVZ?usp=shar (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-19 13:02 · auto-handoff saved to `2026-12-19_13-02_omb-autocompact-handoff.md` (12 recent items)
