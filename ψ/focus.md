@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-21 13:02 · Q: [Image: original 2392x2896, displayed at 1652x2000. Multiply coordinates by 1.45 to map to → A: พี่ครับ ชุดช่วงบ่ายเสร็จแล้ว **107 รูป** ระบบรันจบไม่มีข้อผิดพลาด ยังไม่ได้อัป Drive ไฟล์อยู่ที่ `/Volumes/1/20.12.69 ช่วงบ่าย_ส่งลูกค้า` (`Club S-1` ถึง `Club S-107` รวม 130 MB) ผมเปิดดูภาพรวมทั้ง 2  (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-21 13:42 · Q: เพราะว่าจริงๆเรามีพวกก็จะมีพวกโปรแกรมแก้รูปป้องกันได้นะพวกหลับตาหรืออะไรเงี้ยบางรูปที่มันส → A: Bo was right: the culler threw out 22 photos as "eyes closed", and I've looked through all 26 rejected shots by eye. Nearly all of them had small eyes or smiling squints, not closed eyes. They're good (full: ψ/memory/logs/omb-body.log)
