@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-21 11:54 · Q: [Image: source: /private/tmp/claude-501/-Users-admin--openmausbot-fleet-sandboxes-06-gemin → A: พี่โบครับ **Mac Lab ยังไม่เห็นกล้องเลยครับ** เลยยังโหลดรูปไม่ได้ (เช็กล่าสุด 11:55) - พอร์ต USB เห็นแค่คีย์บอร์ด Corsair กับ SSD SanDisk (`/Volumes/1`) ไม่มีกล้อง Sony หรือการ์ดโผล่มาเลย - ในเครื่องยั (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-21 14:30 · Q: เธอทำมาให้เรียบร้อยเลย → A: อัปเสร็จแล้วครับ ใช้ลิงก์เดิมได้เลย ตอนนี้มี 119 รูป เรียงเลข Club S-1 ถึง Club S-119 ไม่มีเลขข้าม https://drive.google.com/drive/folders/1Q8spqTxKqZtc1pxXuc8iZq_EqfjohZ29?usp=sharing **ที่ทำไป** - ตั (full: ψ/memory/logs/omb-body.log)
