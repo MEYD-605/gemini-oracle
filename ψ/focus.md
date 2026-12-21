@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-21 20:56 · auto-handoff saved to `2026-12-21_20-56_omb-autocompact-handoff.md` (12 recent items)
+**OMB body (auto)**: 2026-12-21 21:44 · Q: [Image: original 2880x1360, displayed at 2000x944. Multiply coordinates by 1.44 to map to  → A: ช่วงบนเวทีแก้แล้ว อัปทับลิงก์เดิมครบ 211 รูป 👉 https://drive.google.com/drive/folders/19bxrvEfFe6agyCK1bj_D8N6EsLKCnjCf?usp=sharing **สิ่งที่แก้:** ทำใหม่จากไฟล์ RAW 13 ใบ คือ #123–#132, #134, #148 แล (full: ψ/memory/logs/omb-body.log)
