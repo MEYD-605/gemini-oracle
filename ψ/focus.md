@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-21 19:41 · auto-handoff saved to `2026-12-21_19-41_omb-autocompact-handoff.md` (12 recent items)
+**OMB body (auto)**: 2026-12-21 20:08 · auto-handoff saved to `2026-12-21_20-08_omb-autocompact-handoff.md` (11 recent items)
