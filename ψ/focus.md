@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-21 18:54 · Q: อัพรูปมาเลยกูจะดูรูป → A: อัปชุดช่วงเย็นขึ้น Drive แล้วครับ ทั้งหมด 225 รูป เปิดดูได้เลย https://drive.google.com/drive/folders/19bxrvEfFe6agyCK1bj_D8N6EsLKCnjCf?usp=sharing - ตั้งชื่อโฟลเดอร์ว่า `20.12.69 On Air Christmas Sho (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-21 19:41 · auto-handoff saved to `2026-12-21_19-41_omb-autocompact-handoff.md` (12 recent items)
