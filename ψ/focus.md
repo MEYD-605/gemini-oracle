@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-21 11:46 · Q: https://www.facebook.com/share/v/1Dpjnn2cpH/ เดี๋ยวนี้เขาหาเก็บเศษพวกนี้มารวมกันได้เงินใช้ → A: กำลังเปิดดูคลิปจากลิงก์ที่พี่โบส่งมาในเบราว์เซอร์ในตัว เพื่อดูว่าเป็นเศษอะไรครับ ในคลิปนั้นคือ **แผ่นไส้เงินแท้ (99.9%) ที่แกะออกมาจากฟิวส์แรงสูง/ฟิวส์อุตสาหกรรม (HRC/NH Fuse)** ครับ (จากคลิปช่อง `Sum (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-21 11:54 · Q: [Image: source: /private/tmp/claude-501/-Users-admin--openmausbot-fleet-sandboxes-06-gemin → A: พี่โบครับ **Mac Lab ยังไม่เห็นกล้องเลยครับ** เลยยังโหลดรูปไม่ได้ (เช็กล่าสุด 11:55) - พอร์ต USB เห็นแค่คีย์บอร์ด Corsair กับ SSD SanDisk (`/Volumes/1`) ไม่มีกล้อง Sony หรือการ์ดโผล่มาเลย - ในเครื่องยั (full: ψ/memory/logs/omb-body.log)
