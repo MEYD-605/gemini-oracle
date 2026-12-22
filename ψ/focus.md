@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-22 12:25 · auto-handoff saved to `2026-12-22_12-25_omb-autocompact-handoff.md` (10 recent items)
+**OMB body (auto)**: 2026-12-22 12:38 · Q: The current message is a reply to an earlier message from Assistant. Treat the quoted exce → A: รวมของที่ใช้จริงไว้ใน `clubs-studio` แล้วครับ ยกเว้นโมเดลของ Aftershoot ที่แยกไว้ต่างหาก ทั้งหมดยังอยู่ในชุดพัฒนา ตัวที่ใช้งานจริงยังไม่เปลี่ยน และของเดิมไม่ได้ลบ | กลุ่ม | มีอะไร | อยู่ที่ไหน | |---| (full: ψ/memory/logs/omb-body.log)
