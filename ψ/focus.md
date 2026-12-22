@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-22 15:42 · Q: เป็นไงบ้าง → A: **ไปได้ดีครับ ระบบแต่งรูปตัวใหม่ใช้งานจริงแล้ว** ตอนนี้ No.4 กำลังทำด่านสุดท้าย คือรวมโค้ดที่ให้เครื่องเกมทำงานเองได้ แล้วทดสอบเต็มรอบ 100 รูป ยังไม่มีผลกลับมา **เสร็จแล้ววันนี้** - **คัดรูป:** ใบดีที (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-22 16:04 · Q: [Image: original 2392x2896, displayed at 1652x2000. Multiply coordinates by 1.45 to map to → A: **ระบบผ่านรอบเต็ม 100 รูปแล้วครับ** งานของ No.4 ถูกกดหยุดก่อนส่งรายงาน แต่ตัวทดสอบรันจบไปแล้ว ผมเลยตรวจผลเอง และไม่ได้สั่งอะไรรันต่อ **ผลทดสอบ** - **รูปออกครบ:** จาก RAW 100 ใบ ได้ 98 ใบทั้งไซส์เต็มแล (full: ψ/memory/logs/omb-body.log)
