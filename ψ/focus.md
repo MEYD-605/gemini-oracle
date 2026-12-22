@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-22 15:13 · Q: [@08-agy-nano2] [This conversation was compacted and is continuing in a fresh engine sessi → A: **clubs-studio รันจบบนเครื่องเกมเองได้แล้วครับ และผลตรงกับชุดที่สั่งจาก MacLab** ทดสอบด้วย RAW 100 ใบเดิม โค้ดยังอยู่ในสาขา `port-game-1222` (`26b06f0`) ไม่ได้รวมเข้าตัวหลัก **ที่ผมตรวจซ้ำเอง** - **คั (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-22 15:42 · Q: เป็นไงบ้าง → A: **ไปได้ดีครับ ระบบแต่งรูปตัวใหม่ใช้งานจริงแล้ว** ตอนนี้ No.4 กำลังทำด่านสุดท้าย คือรวมโค้ดที่ให้เครื่องเกมทำงานเองได้ แล้วทดสอบเต็มรอบ 100 รูป ยังไม่มีผลกลับมา **เสร็จแล้ววันนี้** - **คัดรูป:** ใบดีที (full: ψ/memory/logs/omb-body.log)
