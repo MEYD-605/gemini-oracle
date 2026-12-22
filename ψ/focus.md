@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-22 21:38 · Q: [@05-gmforge] Your downstream room requests have settled. Review the results against your  → A: **ยังปิดงานไม่ได้ครับ เหลือตรวจหลังสอบจบข้อเดียว** ตอนที่ผมเช็กล่าสุด 4.17 ยังรันอยู่ และชุดสอบยังอยู่ที่ exam40 ของ 4.17 **เสร็จแล้ว** - **เรียกแชตใหญ่คืน:** ใช้ได้จริงบนตัวที่รันอยู่ ผมทดสอบ 2 รอบ อ (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-23 00:28 · Q: มันมีเทคโนโลยีอะไรที่เราทำให้เราส่งออกรูปได้เร็วกว่าเดิมไหมหรือทำกระบวนการที่ทำอยู่ได้เร็ว → A: **เร็วขึ้นได้อีกครับ** งาน 100 รูปตอนนี้ใช้ 24 นาที ผมประเมินว่าเหลือราว 16-17 นาที โดยไม่เปลี่ยนวิธีแต่งภาพ เพราะเวลาที่เสียส่วนใหญ่คือเครื่องรอกัน ⚠️ **ไดรฟ์รูป `/Volumes/1` ไม่ขึ้นบน MacLab แล้ว**  (full: ψ/memory/logs/omb-body.log)
