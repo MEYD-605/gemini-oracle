@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-22 12:13 · Q: [Image: original 1920x2530, displayed at 1518x2000. Multiply coordinates by 1.26 to map to → A: ใช่ครับ ดีขึ้นจริง แต่ยังมีบั๊กที่ต้องเก็บ ผมไล่ระบบกับงานเย็น 20.12 แล้ว ตอนนี้**ยังไม่ได้แก้** ส่งรายการให้ No.4 ลงมือแล้ว เสร็จแล้วผมจะเปิดดูรูปเองก่อนรวมเข้าตัวจริง **ที่เจอ เรียงตามความสำคัญ** 1. (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-22 12:25 · auto-handoff saved to `2026-12-22_12-25_omb-autocompact-handoff.md` (10 recent items)
