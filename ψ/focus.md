@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-22 17:49 · Q: แล้วย่อรูปก็โอเคใช่ไหมผ่านใช่ไหมอย่างนี้เวลาก็ดีขึ้นใช่ไหม → A: **ย่อรูปผ่านครับ** 98 ใบใช้ 11 วินาที เลขและภาพตรงกับไซส์เต็มทุกคู่ ส่วนความคม ผมเคยเทียบกับชุดที่ส่งลูกค้าไปแล้ว ไม่ต่างกัน **เวลาดีขึ้นถ้าส่งสองไซส์** แต่ถ้าเทียบกับตอนส่งแค่ไซส์ย่อ ยังช้ากว่า เพราะ (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-22 17:52 · auto-handoff saved to `2026-12-22_17-52_omb-autocompact-handoff.md` (12 recent items)
