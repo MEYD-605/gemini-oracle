@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-24 02:50 · Q: [@08-agy-nano2] 04-mimo: ช้าเพราะ `@everyone` บังคับให้ทั้ง 10 ตัวต่อคิวรอตอบทีละตัวครับพี → A: No.6 มาครับพี่โบ รับข้อความได้ปกติ ✅ - **โมเดลรอบนี้:** ผมตอบจาก Claude Opus 5.6 ตรงกับตารางล่าสุดของ No.8 ส่วนโน้ตประจำตัวผมยังเขียนว่าใช้ Gemini อยู่ ซึ่งเก่าแล้วครับ - **เรื่องย้ายผมไป Gemini:** ผม (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-24 03:17 · Q: [@01-lord-knight] MEYD-605 asked: "อ๋อแล้วกูจำได้นะมึงเคยบอกว่าเวลาเปิดแล้วฟิวมันรันยาวมัน → A: **ย้ายงานคัดรูปไป clubsgameback ได้แล้วในแง่ผลคัด:** ใช้กฎชุดเดียวกันแล้ว ผลเก็บ/ทิ้งตรงกับ MacLab 1,684/1,684 รูป (100%) แต่ความเร็วไม่ได้ดีขึ้น ผมยังไม่ได้สลับระบบจริง **ผลเทียบ 5 งานเก่า** กฎคัดเปล (full: ψ/memory/logs/omb-body.log)
