@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-24 03:17 · Q: [@01-lord-knight] MEYD-605 asked: "อ๋อแล้วกูจำได้นะมึงเคยบอกว่าเวลาเปิดแล้วฟิวมันรันยาวมัน → A: **ย้ายงานคัดรูปไป clubsgameback ได้แล้วในแง่ผลคัด:** ใช้กฎชุดเดียวกันแล้ว ผลเก็บ/ทิ้งตรงกับ MacLab 1,684/1,684 รูป (100%) แต่ความเร็วไม่ได้ดีขึ้น ผมยังไม่ได้สลับระบบจริง **ผลเทียบ 5 งานเก่า** กฎคัดเปล (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-24 03:44 · Q: [Image: original 2392x336, displayed at 2000x281. Multiply coordinates by 1.20 to map to o → A: **ขั้นคัดรูปรันบน clubsgameback เป็นค่าเริ่มต้นแล้วครับ** ส่วนกฎไม่ได้หลวมจนต้องตัดเพิ่ม จุดที่ควรแก้คือกฎตัดรูปดีทิ้ง (ยังไม่ได้แก้) ## 1) สลับเครื่อง - **ทดสอบครบเส้นทาง:** งานเก่า 58 รูปผ่านตั้งแต่ (full: ψ/memory/logs/omb-body.log)
