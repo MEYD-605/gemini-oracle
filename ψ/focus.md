@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-23 21:29 · Q: [@05-gmforge] MEYD-605 asked: "แต่งรูปเสร็จก็ restart ได้แล้วแต่มึงชอบเครื่องใหม่อยู่ใช่". → A: **ยังรีบูตไม่ได้ครับ งานแต่งรูปของพี่โบจบแล้ว แต่ `photo-kit` ของผมยังรันอยู่** (เช็ก 21:28 น.) **1. งานแต่งรูป: จบแล้ว** - "23.12.69 บ้านงานบิ้วอิน" มี `Original` 179 และ `Custom for social` 179 รูป  (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-24 00:29 · Q: [@no3] Your downstream room requests have settled. Review the results against the request: → A: **DeepSeek 4.1 แต่งรูปได้เหมือนกันครับ** ผมเทียบรูปที่ No.3 สั่งกับที่ผมสั่งครบ 12 รูป ทั้ง 2 ขนาด สีต่างกันเฉลี่ยไม่ถึง 0.001 จาก 255 ระดับ มองด้วยตาไม่เห็นความต่าง ที่ออกมาเหมือนกันเพราะโปรแกรมเป็นค (full: ψ/memory/logs/omb-body.log)
