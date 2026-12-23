@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-24 00:29 · Q: [@no3] Your downstream room requests have settled. Review the results against the request: → A: **DeepSeek 4.1 แต่งรูปได้เหมือนกันครับ** ผมเทียบรูปที่ No.3 สั่งกับที่ผมสั่งครบ 12 รูป ทั้ง 2 ขนาด สีต่างกันเฉลี่ยไม่ถึง 0.001 จาก 255 ระดับ มองด้วยตาไม่เห็นความต่าง ที่ออกมาเหมือนกันเพราะโปรแกรมเป็นค (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-24 00:49 · Q: มันจะดึงรูปกลับไปเก็บ พี่แม็คแลปทำเห*้ยอะไรเครื่องมันยิ่งจะเต็มอยู่ะ → A: **ผมวางขั้นตอนไม่ดีเองครับ ยกเลิกแล้ว จะไม่ดึงรูปทดสอบมาเก็บที่ MacLab** รูปอยู่บนดิสก์เครื่องเกม รีสตาร์ทแล้วไม่หาย และยังไม่ได้ดึงอะไรมาเลย พื้นที่ตอนนี้ (เช็ก 00:48 น.): - **MacLab:** ใช้ไป 87% เหล (full: ψ/memory/logs/omb-body.log)
