@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-23 20:53 · auto-handoff saved to `2026-12-23_20-53_omb-autocompact-handoff.md` (12 recent items)
+**OMB body (auto)**: 2026-12-23 21:23 · Q: [@05-gmforge] MEYD-605 asked: "กำลังทดสอบเครื่องกันอยู่อย่าเพิ่ง restart รีสตาร์ทเครื่องแต → A: **คำสั่งตรวจหลังบูตพร้อมใช้แล้วครับ ลองรันจริงก่อนบูตได้ `PASS` ใน 69 วินาที** ผมไม่ได้รีบูตเครื่อง และรับทราบว่าใช้งานได้ตามปกติ **คำสั่งเต็ม (สั่งจาก MacLab):** ```bash ssh clubsgameback 'bash ~/Clu (full: ψ/memory/logs/omb-body.log)
