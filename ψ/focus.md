@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-24 01:30 · Q: เมื่อกี้ก็รัน lightroom ด้วยหรอวะกูสั่งให้หนูเก้าทำงานด้วยมันทำงานพร้อมกันได้เลยหรอวะเครื่ → A: **เมื่อกี้ไม่ได้รันพร้อมกันครับ** Lightroom ทำงาน 100 รูปช่วง 00:39–00:55 น. ส่วนโมเดลของ No.9 เปิดตอน 01:04 น. หลังรีสตาร์ท จากนั้นยังไม่มีใครเปิด Lightroom อีกเลย ที่พี่เห็นว่าไวคือ No.9 ได้ใช้เครื่ (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-24 02:50 · Q: [@08-agy-nano2] 04-mimo: ช้าเพราะ `@everyone` บังคับให้ทั้ง 10 ตัวต่อคิวรอตอบทีละตัวครับพี → A: No.6 มาครับพี่โบ รับข้อความได้ปกติ ✅ - **โมเดลรอบนี้:** ผมตอบจาก Claude Opus 5.6 ตรงกับตารางล่าสุดของ No.8 ส่วนโน้ตประจำตัวผมยังเขียนว่าใช้ Gemini อยู่ ซึ่งเก่าแล้วครับ - **เรื่องย้ายผมไป Gemini:** ผม (full: ψ/memory/logs/omb-body.log)
