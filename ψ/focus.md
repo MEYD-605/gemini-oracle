@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-23 20:25 · Q: ของกล้อง sony a73 พวกเลนส์ wide มันต้องแก้โค้งแก้ขอบมืดด้วยนะดูดีๆแล้วก็ให้รูปมันสีเท่ากัน → A: **จริงครับ ขอบมืดของ A7III ยังแก้ไม่พอ ผมกำลังทดสอบค่าที่แรงขึ้น แล้วจะทำไฟล์เต็มของกล้องนี้ใหม่ทั้งหมด** วัดจากรูปที่แต่งแล้วได้แบบนี้ | กล้อง + เลนส์ 16-28 | มุมมืดก่อนแก้ | หลังแก้รอบนี้ | |---|--- (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-23 20:53 · auto-handoff saved to `2026-12-23_20-53_omb-autocompact-handoff.md` (12 recent items)
