@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-23 22:44 · Q: เปิดสาธารณะมาเลย → A: **เปิดสาธารณะแล้วครับ** ใครมีลิงก์ก็ดูและโหลดได้โดยไม่ต้องล็อกอิน แต่แก้หรือลบไม่ได้ 👉 https://drive.google.com/drive/folders/1eXc1WZU46eq4QeyMN6WvevJDNPK2xxty?usp=sharing ผมลองแบบไม่ล็อกอินแล้ว เปิดไ (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-23 23:17 · Q: [Image: original 1510x2010, displayed at 1502x2000. Multiply coordinates by 1.01 to map to → A: **แก้ 47–52 ครบทั้ง 6 รูปแล้วครับ** พี่พูดถูก สีในชุดนี้ไล่ไม่เนียนจริง ไฟล์ใหม่ขึ้น Drive ทั้ง 2 ขนาดแล้ว ลิงก์เดิม 👉 https://drive.google.com/drive/folders/1eXc1WZU46eq4QeyMN6WvevJDNPK2xxty?usp=shar (full: ψ/memory/logs/omb-body.log)
