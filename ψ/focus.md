@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-23 21:44 · Q: [Wait finished: งาน photo-kit บน clubsgameback] ตรวจแบบอ่านอย่างเดียวบน clubsgameback (ssh → A: **งานของผมบน clubsgameback จบหมดแล้วครับ แต่ยังไม่ควรรีบูต เพราะ No.8 กำลังลงธีมเดสก์ท็อปอยู่** (เช็ก 21:43 น.) - **งานแต่งรูป:** "23.12.69 บ้านงานบิ้วอิน" อยู่ครบ ทั้ง `Original` 179 รูปและ `Custom f (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-23 22:44 · Q: เปิดสาธารณะมาเลย → A: **เปิดสาธารณะแล้วครับ** ใครมีลิงก์ก็ดูและโหลดได้โดยไม่ต้องล็อกอิน แต่แก้หรือลบไม่ได้ 👉 https://drive.google.com/drive/folders/1eXc1WZU46eq4QeyMN6WvevJDNPK2xxty?usp=sharing ผมลองแบบไม่ล็อกอินแล้ว เปิดไ (full: ψ/memory/logs/omb-body.log)
