@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-23 23:48 · Q: เป็นอะไรวะ → A: **ไม่ได้พังครับ คำสั่งทดสอบของผมโดนสั่งหยุดกลางคัน ผมเลยหยุดรอพี่** ผมไม่รู้ว่าใครหรืออะไรกดหยุด แต่ตัวทดสอบบนเครื่องเกมยังรันต่ออยู่ เครื่อง 67 องศา ปกติดี **เสร็จแล้ว** - แปลงโมเดลแบบ Apple ครบ 9 ตั (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-24 00:25 · Q: [@01-lord-knight] A teammate you are waiting on stopped on a question for MEYD-605 or for  → A: No.1 ถามมาว่าจะเปิดบริการ 4 ตัวที่หายไปหลัง MacLab รีสตาร์ทเมื่อเช้า 23 ธ.ค. ไหม **ผมตอบว่ายังไม่เปิด รอพี่ตัดสินครับ** - **`mm-no9-bridge`:** ต่อกับ No.9 ตัวเก่าบนคลาวด์ ซึ่งตั้งงบไว้ $5 ต่อรอบ เปิดค (full: ψ/memory/logs/omb-body.log)
