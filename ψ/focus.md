@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-24 01:12 · Q: [@no3] Your downstream room requests have settled. Review the results against the request: → A: **ทดสอบ 100 รูปจบแล้วครับ: No.3 (DeepSeek 4.1) สั่งงานแต่งรูปเองได้ แต่ยังให้ตัดสินตัดรูปคนเดียวไม่ได้** เครื่องเกมกลับมาปกติแล้ว ไม่มีอะไรค้างจากการรีสตาร์ท - **เวลา:** ราว 16 นาทีต่อ 100 RAW ได้ 98  (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-24 01:30 · Q: เมื่อกี้ก็รัน lightroom ด้วยหรอวะกูสั่งให้หนูเก้าทำงานด้วยมันทำงานพร้อมกันได้เลยหรอวะเครื่ → A: **เมื่อกี้ไม่ได้รันพร้อมกันครับ** Lightroom ทำงาน 100 รูปช่วง 00:39–00:55 น. ส่วนโมเดลของ No.9 เปิดตอน 01:04 น. หลังรีสตาร์ท จากนั้นยังไม่มีใครเปิด Lightroom อีกเลย ที่พี่เห็นว่าไวคือ No.9 ได้ใช้เครื่ (full: ψ/memory/logs/omb-body.log)
