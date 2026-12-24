@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-24 10:20 · Q: แล้วเมื่อวานโมเดลตัวเล็กที่เอามาใหม่เอามาหมดหรือยังป๊าทำอะไรก็ได้บ้าง โมเดลเล็กทำรูปจาก af → A: **ไฟล์โมเดลที่เราแกะได้เอามาครบทั้งสองเครื่องแล้วครับ แต่ยังแกะความหมายไม่หมด และใช้งานจริงแค่บางส่วน** (เช็กไฟล์กับโค้ดเมื่อกี้) **ชุดใหม่เมื่อวาน 14 ตัว ใช้จริงแล้ว 1 ตัว** - **ใช้แล้ว:** ตัวอ่านตา  (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-24 10:45 · Q: เอาไฟล์จากเครื่องพี่โมมาหมดแล้วใช่ไหมได้อะไรมาบ้างแล้วไปอัลตร้าโค้ด → A: **ไฟล์โมเดลเอามาหมดแล้วครับ** ผมค้นโฟลเดอร์งาน Aftershoot ในเครื่องพี่โมซ้ำเมื่อกี้ นอกจากชุดที่ก๊อปมาแล้วไม่เจอไฟล์โมเดลเหลืออีก **ได้อะไรมาบ้าง** (7.1 GB อยู่บนเครื่องเกม) | ชุด | จำนวน | ใช้ทำอะไร  (full: ψ/memory/logs/omb-body.log)
