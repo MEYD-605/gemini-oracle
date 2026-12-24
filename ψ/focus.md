@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-24 09:16 · Q: [Check back: at 2026-12-23T17:02:30.891Z you set this to come back now (Thu 24 Dec 09:00,  → A: **เครื่องเกมคัด แต่ง และแพ็กรูปจบในตัวเองได้แล้ว พร้อมรับงานครับ** ที่ยังต้องพึ่ง MacLab คือการส่งขึ้น Drive และยังต้องมีคนดูรูปก่อนส่งลูกค้าทุกงาน - **ความพร้อม:** หลังรีสตาร์ทลองแต่งจริง 1 รูป ผ่านแ (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-24 10:20 · Q: แล้วเมื่อวานโมเดลตัวเล็กที่เอามาใหม่เอามาหมดหรือยังป๊าทำอะไรก็ได้บ้าง โมเดลเล็กทำรูปจาก af → A: **ไฟล์โมเดลที่เราแกะได้เอามาครบทั้งสองเครื่องแล้วครับ แต่ยังแกะความหมายไม่หมด และใช้งานจริงแค่บางส่วน** (เช็กไฟล์กับโค้ดเมื่อกี้) **ชุดใหม่เมื่อวาน 14 ตัว ใช้จริงแล้ว 1 ตัว** - **ใช้แล้ว:** ตัวอ่านตา  (full: ψ/memory/logs/omb-body.log)
