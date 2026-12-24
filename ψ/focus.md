@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-24 14:24 · Q: [@04-mimo] A routine run started this work ("ตรวจผลย้าย lightfix 38 GB (ชั่วคราว) · Dec 24 → A: **สำเนาที่สองผ่านแล้วครับ `~/Backups/second-copy-20261224/rc` = 0 สั่ง copy2 ของ lightfix ต่อได้เลย** - **ผลตรวจ:** แฮชใหม่ทั้งสองเครื่องแล้วตรงกันครบ 44,869 ไฟล์ (33.8 GB) ไม่มี mismatch ส่วน symlink (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-24 14:57 · Q: [Image: original 2394x2120, displayed at 2000x1771. Multiply coordinates by 1.20 to map to → A: **ยังไม่เสร็จครับ รอบแรก 24 รูปยังสู้ชุดที่ส่งลูกค้าไม่ได้** ผมเลยเขียนตัววางแผนแสงสีสำหรับงานบ้านเพิ่ม ตอนนี้กำลังแต่งใหม่จาก RAW ครบ 179 รูปบนเครื่องเกม **รอบแรก ใช้โปรแกรมเดิมล้วน (5 นาที 37 วิ)**  (full: ψ/memory/logs/omb-body.log)
