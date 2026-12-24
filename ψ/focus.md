@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-24 10:45 · Q: เอาไฟล์จากเครื่องพี่โมมาหมดแล้วใช่ไหมได้อะไรมาบ้างแล้วไปอัลตร้าโค้ด → A: **ไฟล์โมเดลเอามาหมดแล้วครับ** ผมค้นโฟลเดอร์งาน Aftershoot ในเครื่องพี่โมซ้ำเมื่อกี้ นอกจากชุดที่ก๊อปมาแล้วไม่เจอไฟล์โมเดลเหลืออีก **ได้อะไรมาบ้าง** (7.1 GB อยู่บนเครื่องเกม) | ชุด | จำนวน | ใช้ทำอะไร  (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-24 11:14 · Q: [@claude-verifier] [Messages this conversation received that your session has not seen yet → A: การรันรอบสุดท้ายกับ commit `8369e5e` ผ่านแล้ว เหลือรอผลรีวิวจาก No.4 จึงยังไม่ปิดงาน - **เทสต์:** ผ่าน 138/138 รอบแรกได้ 137/138 เพราะผมใส่ไฟล์ตั้งค่าของเครื่องเกมลงในสำเนาที่ใช้เทสต์ ตัวส่งงานคัดข้าม (full: ψ/memory/logs/omb-body.log)
