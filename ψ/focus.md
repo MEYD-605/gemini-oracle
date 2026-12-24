@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-25 00:40 · Q: เปิดกลับมาแล้ว → A: **แก้บั๊กโปรแกรมทำรูปครบทั้ง 5 ข้อ และติดตั้งบนเครื่องเกมกับ MacLab แล้วครับ** เว็บ photo.clubsxai.com เปิดได้ และงานเดิม 2 งานยังอยู่ครบ 1. **เพิ่มรูปเข้างานเดิม:** ระบบเห็นรูปใหม่ คัดใหม่ และแต่งเฉพ (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-25 01:18 · Q: แล้วเป็นไงบ้างสรุปตอนนี้ใช้เครื่องมืออะไรแต่งบ้างมาร่วมไว้ยังไงที่ไหน → A: **ตอนนี้รวมเป็นโปรแกรมเดียวแล้วครับ ชื่อ `clubs-studio`** อยู่บนเครื่องเกม สั่งครั้งเดียวก็คัด แต่ง และแพ็กให้จนจบ **เครื่องมือตามลำดับงาน** 1. **คัดรูป:** โมเดล Aftershoot 29 ตัว ดูหน้า ตา ความชัด แล (full: ψ/memory/logs/omb-body.log)
