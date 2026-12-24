@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-24 13:07 · Q: [Image: original 1880x2560, displayed at 1469x2000. Multiply coordinates by 1.28 to map to → A: **ใช่ครับ งานบิ้วอินอยู่บน [Google Drive](https://drive.google.com/drive/folders/1eXc1WZU46eq4QeyMN6WvevJDNPK2xxty?usp=sharing) ครบ 179 รูป รูปละ 2 ขนาด** ผมเช็กบน Drive ล่าสุดเมื่อคืน 00:44 น. **ฟ้าห (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-24 13:59 · Q: [Wait finished: ผลวัดกฎคัดและโมเดลใหม่] ทำงาน assignment a4280e62 ต่อจากจุดเดิม: branch cu → A: **กฎคัดใหม่ควรติดตั้งครับ: ตัดรูปที่ส่งจริงผิดลดจาก 30 เหลือ 10 ใบ จาก 8 งาน 2,568 รูป** ส่วนโมเดลใหม่ยังพิสูจน์ไม่ได้ว่าดีกว่าเดิม จึงยังไม่ต่อเข้าระบบ ## กฎคัด | | งานที่ใช้คิดกฎ (5 งาน) | งานที่ไม่ (full: ψ/memory/logs/omb-body.log)
