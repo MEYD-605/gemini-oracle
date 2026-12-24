@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-24 15:15 · Q: [Image: original 2732x1024, displayed at 2000x750. Multiply coordinates by 1.37 to map to  → A: **ทำได้ครับ ผมลองปั้นตู้กลางห้องแต่งตัวจากรูปงานจริงของเขา 1 ชิ้น** หมุนดูในแชตด้านบนได้เลย แตะลิ้นชักให้เปิด และเปลี่ยนสีตู้ได้ 4 สี ![เทียบรูปจริงกับโมเดล](/Users/admin/.openmausbot-fleet/sandboxes/ (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-24 15:54 · Q: [Image: source: /private/tmp/claude-501/-Users-admin--openmausbot-fleet-sandboxes-01-lord- → A: **ได้ครับ ทำห้องแต่งตัวจริงๆ ไว้ข้างหลังตู้ได้เลย** ยังหมุนดู เปิดลิ้นชัก และเปลี่ยนวัสดุได้เหมือนเดิม ตอนนี้พื้นหลังเป็นแค่สีเทาเรียบ ตู้เลยดูลอยๆ **ของที่ใช้สร้างตอนนี้** - **วัดขนาดจากรูป:** Python (full: ψ/memory/logs/omb-body.log)
