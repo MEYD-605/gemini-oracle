@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-24 17:18 · Q: [@01-lord-knight] MEYD-605 asked: "เดี๋ยวกูลองทดสอบเอาเครื่องเกมใหม่ออกนอกบ้านด้วยนะเดี๋ยว → A: รับทราบครับ ผมจะถือว่า clubsgameback ปิดโดยตั้งใจ จนกว่าพี่โบจะเปิดเครื่องเอง - **ไม่ปลุก ไม่กู้เครื่อง** และไม่เริ่มงานใหม่บนเครื่องนั้น ทั้งคัดรูป แต่งรูป โมเดลในเครื่อง และสำรองข้อมูล - **งานคัดรูป (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-24 19:09 · Q: เราไช้ผ่าน9routerไง → A: ใช่ครับ ผมพลาดเองที่ถามเรื่องสิทธิ์ฟรีกับค่าใช้จ่าย **อัลตร้ารีวิวตัวคลาวด์วิ่งผ่าน 9router ไม่ได้ครับ** เอกสารของ Claude Code ระบุว่าต้องล็อกอินบัญชี claude.ai โดยตรง ส่วนเครื่องนี้ใช้คีย์ผ่าน 9route (full: ψ/memory/logs/omb-body.log)
