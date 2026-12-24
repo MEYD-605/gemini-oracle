@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-24 13:59 · Q: [Wait finished: ผลวัดกฎคัดและโมเดลใหม่] ทำงาน assignment a4280e62 ต่อจากจุดเดิม: branch cu → A: **กฎคัดใหม่ควรติดตั้งครับ: ตัดรูปที่ส่งจริงผิดลดจาก 30 เหลือ 10 ใบ จาก 8 งาน 2,568 รูป** ส่วนโมเดลใหม่ยังพิสูจน์ไม่ได้ว่าดีกว่าเดิม จึงยังไม่ต่อเข้าระบบ ## กฎคัด | | งานที่ใช้คิดกฎ (5 งาน) | งานที่ไม่ (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-24 14:24 · Q: [@04-mimo] A routine run started this work ("ตรวจผลย้าย lightfix 38 GB (ชั่วคราว) · Dec 24 → A: **สำเนาที่สองผ่านแล้วครับ `~/Backups/second-copy-20261224/rc` = 0 สั่ง copy2 ของ lightfix ต่อได้เลย** - **ผลตรวจ:** แฮชใหม่ทั้งสองเครื่องแล้วตรงกันครบ 44,869 ไฟล์ (33.8 GB) ไม่มี mismatch ส่วน symlink (full: ψ/memory/logs/omb-body.log)
