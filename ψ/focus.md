@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-24 12:48 · Q: [@04-mimo] Your downstream room requests have settled. Review the results against your ass → A: **`lightfix` ของ No.4 ยังอยู่บน MacLab ครับ ยังไม่ได้ส่งหรือลบอะไร** ผมเพิ่งสั่งให้ No.4 เริ่มย้าย เพราะงานส่งของ No.6 จบแล้วและคิวว่าง - **ของที่จะย้าย:** No.4 รายงานว่าเป็นงานแต่งรูปทั้งหมด 54,866 ไ (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-24 13:07 · Q: [Image: original 1880x2560, displayed at 1469x2000. Multiply coordinates by 1.28 to map to → A: **ใช่ครับ งานบิ้วอินอยู่บน [Google Drive](https://drive.google.com/drive/folders/1eXc1WZU46eq4QeyMN6WvevJDNPK2xxty?usp=sharing) ครบ 179 รูป รูปละ 2 ขนาด** ผมเช็กบน Drive ล่าสุดเมื่อคืน 00:44 น. **ฟ้าห (full: ψ/memory/logs/omb-body.log)
