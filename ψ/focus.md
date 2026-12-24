@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-24 11:14 · Q: [@claude-verifier] [Messages this conversation received that your session has not seen yet → A: การรันรอบสุดท้ายกับ commit `8369e5e` ผ่านแล้ว เหลือรอผลรีวิวจาก No.4 จึงยังไม่ปิดงาน - **เทสต์:** ผ่าน 138/138 รอบแรกได้ 137/138 เพราะผมใส่ไฟล์ตั้งค่าของเครื่องเกมลงในสำเนาที่ใช้เทสต์ ตัวส่งงานคัดข้าม (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-24 11:31 · Q:  → A: เรียบร้อยแล้วครับ แก้ครบ 6 ข้อและติดตั้งแล้วทั้ง MacLab กับเครื่องเกม (`2c3dd48`) ผมถือว่า "ทำให้เรียบร้อย" คือสั่งให้ติดตั้งด้วย ยังไม่ได้ push และยังรอผลรีวิวจาก No.4 **เจอเพิ่มและแก้แล้ว 2 จุด** -  (full: ψ/memory/logs/omb-body.log)
