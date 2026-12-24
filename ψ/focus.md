@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-24 16:49 · Q: [Image: original 1996x1992, displayed at 1932x1928. Multiply coordinates by 1.03 to map to → A: **รอบสองเรนเดอร์ครบ 179 รูปแล้ว แต่ยังไม่ควรเอาไปแทนชุดที่ส่งลูกค้าครับ** สีในบ้านใกล้ชุดส่งขึ้นมาก แต่รูปนอกบ้านยังแพ้ชัดเจน ผมเทียบกับชุดส่งครบทุกคู่จากภาพย่อ ขยายดู 24 คู่ และซูมไฟล์เต็ม 6 คู่ - ** (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-24 17:18 · Q: [@01-lord-knight] MEYD-605 asked: "เดี๋ยวกูลองทดสอบเอาเครื่องเกมใหม่ออกนอกบ้านด้วยนะเดี๋ยว → A: รับทราบครับ ผมจะถือว่า clubsgameback ปิดโดยตั้งใจ จนกว่าพี่โบจะเปิดเครื่องเอง - **ไม่ปลุก ไม่กู้เครื่อง** และไม่เริ่มงานใหม่บนเครื่องนั้น ทั้งคัดรูป แต่งรูป โมเดลในเครื่อง และสำรองข้อมูล - **งานคัดรูป (full: ψ/memory/logs/omb-body.log)
