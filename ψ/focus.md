@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-24 12:22 · Q: มึงไม่ต้องมาติดบน mac lab เดียวนะเว้ย max lab ไล่ให้เบาที่สุดเว้ยตอนนี้ทุกอย่างที่เป็นงานห → A: **เข้าใจแล้วครับ ให้ MacLab เบาที่สุด ตอนที่พี่ถามยังย้ายไม่หมด** ตอนนี้โปรแกรมแต่งรูป โมเดล Lightroom และเว็บอยู่บนเครื่องเกมแล้ว เหลือไฟล์งานเก่ากับตัวส่ง Drive ที่ยังอยู่บน MacLab **เพิ่งย้ายเมื่อก (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-24 13:07 · Q: [Image: original 1880x2560, displayed at 1469x2000. Multiply coordinates by 1.28 to map to → A: **ใช่ครับ งานบิ้วอินอยู่บน [Google Drive](https://drive.google.com/drive/folders/1eXc1WZU46eq4QeyMN6WvevJDNPK2xxty?usp=sharing) ครบ 179 รูป รูปละ 2 ขนาด** ผมเช็กบน Drive ล่าสุดเมื่อคืน 00:44 น. **ฟ้าห (full: ψ/memory/logs/omb-body.log)
