@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-24 03:44 · Q: [Image: original 2392x336, displayed at 2000x281. Multiply coordinates by 1.20 to map to o → A: **ขั้นคัดรูปรันบน clubsgameback เป็นค่าเริ่มต้นแล้วครับ** ส่วนกฎไม่ได้หลวมจนต้องตัดเพิ่ม จุดที่ควรแก้คือกฎตัดรูปดีทิ้ง (ยังไม่ได้แก้) ## 1) สลับเครื่อง - **ทดสอบครบเส้นทาง:** งานเก่า 58 รูปผ่านตั้งแต่ (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-24 09:16 · Q: [Check back: at 2026-12-23T17:02:30.891Z you set this to come back now (Thu 24 Dec 09:00,  → A: **เครื่องเกมคัด แต่ง และแพ็กรูปจบในตัวเองได้แล้ว พร้อมรับงานครับ** ที่ยังต้องพึ่ง MacLab คือการส่งขึ้น Drive และยังต้องมีคนดูรูปก่อนส่งลูกค้าทุกงาน - **ความพร้อม:** หลังรีสตาร์ทลองแต่งจริง 1 รูป ผ่านแ (full: ψ/memory/logs/omb-body.log)
