@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-25 09:29 · Q: ข้างในแบ่งเป็นโปรแกรมทั้งหมดกี่ตัววะแล้วแต่ละตัวมาทำให้เล็กขึ้นดีขึ้นได้ไหม → A: **โปรแกรมของเรามี 8 ตัวหลัก บวก Lightroom อีก 1 ครับ ย่อได้เยอะ** เพราะที่ใหญ่คือโมเดลกับไฟล์ค้าง ส่วนโค้ดเราเล็กอยู่แล้ว | ตัว | หน้าที่ | ทำให้ดีขึ้นได้ตรงไหน | |---|---|---| | 1. ตัวคุมงาน | สั่งทุ (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-25 10:28 · Q: [Image: original 2392x656, displayed at 2000x548. Multiply coordinates by 1.20 to map to o → A: **ทำได้ครับ รุ่นใหม่เร็วขึ้น ติดตั้งแล้วทั้งเครื่องเกมและ MacLab** ใช้ของเดิมทั้งหมด ไม่ได้เพิ่มหรือเปลี่ยนโมเดล | จุดที่เร่ง | เดิม | ใหม่ | |---|---|---| | เกลี่ยผิว 98 รูป | 3 นาที 51 วิ | **1 นาที (full: ψ/memory/logs/omb-body.log)
