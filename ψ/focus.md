@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-25 12:59 · Q: แล้วจะมีวิธีให้เครื่องเกมใหม่เป็นเครื่องที่แต่งรูปเป็นหลักได้ไหมโดยที่ไฟล์อยู่เครื่องอื่นห → A: **ได้ครับ ให้ไฟล์หลักอยู่เครื่องเกมเก่า แล้วเครื่องใหม่ดึงเฉพาะงานที่กำลังทำมาแคชบน SSD** เครื่องเก่าว่าง 1.4 TB ส่วนเครื่องใหม่ว่าง 873 GB ผมลองอ่าน RAW จากเครื่องเก่าผ่าน `rclone` ที่มีอยู่แล้ว: | | (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-25 13:24 · Q: [Image: original 1640x3360, displayed at 976x2000. Multiply coordinates by 1.68 to map to  → A: **เห็นแล้วครับ เพจ "ถนัดซ้ายถ่ายภาพ" สีสวยจริง และแกะมาทำพรีเซตได้** ผมเจอโพสต์ขายพรีเซต V.2 ที่ลงภาพก่อน/หลังแต่งไว้เอง เลยเทียบได้ตรงๆ แนบให้ดู 3 คู่ ซ้ายก่อน ขวาหลัง **ลายเซ็นของโทนนี้ (วัดจาก 4 คู (full: ψ/memory/logs/omb-body.log)
