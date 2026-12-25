@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-25 17:51 · Q: [Image: original 3000x1570, displayed at 2000x1047. Multiply coordinates by 1.50 to map to → A: **ทำแนวเดียวกับเขาได้ครับ แต่ยังไม่เหมือนเป๊ะ** ผมแต่งให้แล้ว 50 รูปจากงานคริสต์มาส 20 ธ.ค. เลือกงานนี้เพราะถ่ายด้วย Sony A7C และมีทั้งต้นไม้กับร้านกาแฟ ใกล้กับฉากที่เขาถ่าย รอบนี้ผมไม่ได้ใช้ชุดปี 201 (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-25 19:00 · Q: [Image: original 1400x2256, displayed at 1241x2000. Multiply coordinates by 1.13 to map to → A: **ทำโทนสวยใสให้แล้วครับ ครบ 50 รูปชุดเดิม** สว่างขึ้น ขาวสะอาด ผิวอมชมพูขึ้น และเลิกอมเหลืองแบบรอบก่อน ผมเอาแนวมาจากรูปใหม่ๆ ของเขา 16 รูป เช่น งานท้องฟ้า เรือ และชุดแฟชั่นฉากขาว ในภาพเทียบ ซ้ายคือสีเ (full: ψ/memory/logs/omb-body.log)
