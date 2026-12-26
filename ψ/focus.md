@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-26 19:42 · Q: [Image: original 2280x2400, displayed at 1876x1975. Multiply coordinates by 1.22 to map to → A: รับทราบครับ รอบนี้จะคุมเรื่อง over กับย้อนแสงเป็นหลัก ผมดูค่าแสงที่ระบบวางไว้ครบ 223 รูปแล้ว - **กันแสงจ้า:** เกือบทุกรูปถูกลดแสงและดึงส่วนสว่างลงแล้ว รูปที่แดดแรงสุดลดราว 1 สต็อป หลังแต่งเสร็จระบบจะว (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-26 20:17 · Q: [Image: original 2040x1400, displayed at 2000x1373. Multiply coordinates by 1.02 to map to → A: คัดใหม่แล้วครับ **เหลือ 142 จาก 223 รูป** คัดออก 81 ใบ ผมดูครบทุกรูป และซูมหน้าเทียบในกลุ่มที่ถ่ายซ้ำด้วย - **ท่าซ้ำ:** ส่วนใหญ่เก็บใบที่ตาเปิดและสีหน้าดีสุด บางท่าเก็บทั้งเต็มตัวและครึ่งตัว - **ที่[ช (full: ψ/memory/logs/omb-body.log)
