@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-26 22:51 · Q: รูปจปรเสร็จแล้วใช่ไหมแก้แล้วอัพขึ้นมาแล้วใช่ไหมกูจะได้ไปดูอีกรอบนึง → A: ใช่ครับพี่ **แก้แล้วและอัปขึ้นครบแล้ว 203 รูป** ไปดูได้เลย: [รูป จปร. 26 ธ.ค.](https://drive.google.com/drive/folders/14X6INpwTWo4PcYsaACkbegUuqtNPh-O3?usp=sharing) ถ้าเคยเปิดลิงก์นี้ค้างไว้ ให้**รีเฟ (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-26 23:19 · Q: [@04-mimo] [Messages this conversation received that your session has not seen yet, each l → A: **การแก้โปรแกรมให้นิ่งยังไม่เสร็จครับ** ส่วนที่ต้องทดสอบกับรูปจริงยังรอเครื่องเกมเก่าที่ปิดอยู่ ระหว่างนี้ No.4 จับได้ว่า**ผมเลือกงานสอบพลาด** งานเก่า 2 งานที่ผมบอก[ชื่อ] จริงๆ เป็นรูปชุดเดียวกัน 98 ใ (full: ψ/memory/logs/omb-body.log)
