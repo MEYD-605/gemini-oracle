@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-25 22:14 · Q: [@05-gmforge] MEYD-605 asked: "พัฒนาต่อให้มันดีขึ้นเผาโทเคนให้ถึงเที่ยงคืน". This is your  → A: ตรวจเสร็จแล้วครับ พบบั๊กที่ทำซ้ำได้ 16 ข้อ แก้แล้ว 15 ข้อใน [PR #17](https://github.com/MEYD-605/taggo/pull/17) (ยังไม่ merge) เล่นครบ 4 โหมดด้วยผู้เล่นจำลอง 4 คนต่อห้อง ตั้งแต่สร้างห้องจนเล่นซ้ำ เปลี (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-26 21:17 · Q: (งานลูกค้า ไม่เก็บเนื้อหา) → A: ตรวจหน้าที่ตัวเองก่อนเริ่มงานจริง 24 ธ.ค. · แชต 6de0314e-b219-47b6-9ba9-52c915b606fd (full: ψ/memory/logs/omb-body.log)
