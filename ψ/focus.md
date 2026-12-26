@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-26 20:39 · Q: [Check back: at 2026-12-26T13:37:21.078Z you set this to come back now (Sat 26 Dec 20:39,  → A: เลือกสีได้แล้วครับ ใช้แบบที่สี่ เพราะ**ชุดขาวดูขาวสะอาดขึ้นชัด** ฟ้ากับม่วงเหลือแค่จางๆ ในร่มเงา สีหน้า เหรียญ และดอกไม้ไม่เพี้ยน ส่วนชุดกรมท่าสีอ่อนลงนิดเดียว ตอนนี้กำลังเรนเดอร์ครบทั้ง 206 รูปบนเครื (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-26 21:17 · Q: (งานลูกค้า ไม่เก็บเนื้อหา) → A: ตรวจหน้าที่ตัวเองก่อนเริ่มงานจริง 24 ธ.ค. · แชต 6de0314e-b219-47b6-9ba9-52c915b606fd (full: ψ/memory/logs/omb-body.log)
