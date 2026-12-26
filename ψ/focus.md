@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-27 00:24 · Q: [Image: original 1992x2100, displayed at 1876x1978. Multiply coordinates by 1.06 to map to → A: **รูปพี่โมใกล้เสร็จแล้วครับ** ไฟล์ต้นฉบับมาครบ 497 รูป แต่งเสร็จ 4 จาก 5 ชุด และชุดสุดท้าย 117 รูปกำลังทำอยู่ ผมดู 380 รูปแรกครบทุกใบแล้ว โทนโดยรวมดี ไฟม่วง แดง เขียวยังอยู่ แต่ซูมหน้าแล้วเจอ**ใบที่หน (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-27 00:45 · Q: [Image: original 2088x1946, displayed at 1988x1853. Multiply coordinates by 1.05 to map to → A: **งานพี่โมแต่งครบ 497 รูปแล้วครับ ผมดูทุกใบแล้ว** กำลังทำใบแก้ชุดสุดท้ายและเตรียมอัปขึ้น Drive - **ใบบนเวทีที่แก้ 26 ใบ:** ดูเทียบแล้วผ่าน แสงบนหน้าลดลง และเห็นลายผ้าชัดขึ้น - **ชุดสุดท้าย:** เจอหน้าจ (full: ψ/memory/logs/omb-body.log)
