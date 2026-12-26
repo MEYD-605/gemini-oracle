@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-26 23:19 · Q: [@04-mimo] [Messages this conversation received that your session has not seen yet, each l → A: **การแก้โปรแกรมให้นิ่งยังไม่เสร็จครับ** ส่วนที่ต้องทดสอบกับรูปจริงยังรอเครื่องเกมเก่าที่ปิดอยู่ ระหว่างนี้ No.4 จับได้ว่า**ผมเลือกงานสอบพลาด** งานเก่า 2 งานที่ผมบอก[ชื่อ] จริงๆ เป็นรูปชุดเดียวกัน 98 ใ (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-26 23:49 · Q: [Image: original 2088x2224, displayed at 1867x1988. Multiply coordinates by 1.12 to map to → A: **รูป[ชื่อ] 91 รูปผ่านแล้วครับ** ผมดูเทียบก่อน/หลังครบทุกใบ โต๊ะแขกที่มืดสว่างขึ้น ไฟเวทีไม่จ้าเหมือนเดิม และไฟม่วงยังอยู่ เหลือ 4 ใบบนเวทีที่หน้ายังจ้านิดๆ ผมจะซูมดูแล้วแก้ก่อนส่ง ตอนนี้ไฟล์มาแล้ว ** (full: ψ/memory/logs/omb-body.log)
