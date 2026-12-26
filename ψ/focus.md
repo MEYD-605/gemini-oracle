@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-27 01:00 · Q: [Image: original 2088x1112, displayed at 2000x1065. Multiply coordinates by 1.04 to map to → A: **รูปงานปาร์ตี้พี่โมเสร็จแล้วครับ ขึ้น Drive ครบ 497 รูป:** [26.12.69 HAPPY NEW YEAR 2027 DTECH](https://drive.google.com/drive/folders/1QN7VqkpjqQQhQAHx9O7LxM8qIwzHZ0W0?usp=sharing) ใครมีลิงก์ก็เปิดด (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-27 01:39 · Q: (งานลูกค้า ไม่เก็บเนื้อหา) → A: ตรวจหน้าที่ตัวเองก่อนเริ่มงานจริง 24 ธ.ค. · แชต 6de0314e-b219-47b6-9ba9-52c915b606fd (full: ψ/memory/logs/omb-body.log)
