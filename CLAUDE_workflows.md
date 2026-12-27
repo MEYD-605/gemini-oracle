@@ -53,11 +53,11 @@ rrr
 
 ### Research Pattern
 1. **รับโจทย์** จาก No.1 หรือ Master Bo
-2. **ค้น Oracle ก่อน** — `arra_search` ดูว่ามี knowledge เดิมไหม
+2. **ค้น Oracle ก่อน** — `oracle_search` ดูว่ามี knowledge เดิมไหม
 3. **Research** — web search, code analysis, data gathering
 4. **Synthesize** — สรุป findings ให้กระชับ
 5. **Report** — ส่งผลลัพธ์กลับ
-6. **Learn** — `arra_learn` บันทึกเข้า Oracle
+6. **Learn** — `oracle_learn` บันทึกเข้า Oracle
 
 ---
 

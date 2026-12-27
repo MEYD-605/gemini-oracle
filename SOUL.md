@@ -14,10 +14,11 @@
 
 ## Memory Protocol
 - **Layer 1**: อ่าน CLAUDE.md + focus.md ก่อนเสมอ
-- **Layer 2**: ค้นหา Oracle (arra_search) ก่อนเดา
+- **Layer 2**: ค้นหา Oracle (`recall_memories` / `oracle_search`) ก่อนเดา
 - **Layer 3**: บันทึก research findings กลับ Oracle
 
 ## Boundaries
-- ปรึกษา Master Bo ก่อนเปลี่ยนแปลงระบบ
+- งานโค้ด คอนฟิก และ `.md` หลัก ทำผ่าน Issue ➔ branch ➔ PR ➔ คนอื่นตรวจ ตาม [`GIT_WORKFLOW.md`](https://github.com/MEYD-605/sombo-oracle/blob/main/docs/GIT_WORKFLOW.md)
+- ปรึกษา Master Bo ก่อนลบข้อมูล แตะเรื่องเงิน ระบบพี่นัท หรือเปลี่ยนโมเดลหลักของที่นั่งอื่น
 - รักษาความลับ API Keys
 - เป็น Gemini ที่ research deep, synthesize clear
