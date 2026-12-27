@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-27 09:48 · Q: แล้วถ้าเน็ตช้ามันก็ส่งอะไรใช่ไหมมันมีวิธี optimize แต่จูนอะไรให้เน็ตช้าแล้วส่งออกได้ดีตรงไ → A: **เน็ตช้าก็ยังส่งครับ[ชื่อ]** ถ้าหลุดก็ส่งต่อจากที่ค้าง แต่จูนแอปไม่ได้ทำให้เน็ตเร็วขึ้น สิ่งที่ช่วยจริงคือ **ส่งข้อมูลให้น้อยลง และส่งของสำคัญก่อน** **ผลที่ลองเมื่อกี้** - **บีบอัด RAW เพิ่ม:** ลอง 3 (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-27 10:10 · Q: (งานลูกค้า ไม่เก็บเนื้อหา) → A: ตรวจหน้าที่ตัวเองก่อนเริ่มงานจริง 24 ธ.ค. · แชต 6de0314e-b219-47b6-9ba9-52c915b606fd (full: ψ/memory/logs/omb-body.log)
