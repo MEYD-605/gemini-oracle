@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-27 09:21 · Q: จริงๆแบบนี้ถ้าเราทำตัวรับไฟล์ข้อมูลมาแยกแล้วไปเสียบต่อกับกล้องมันก็ส่งออนไลน์ได้ ตลอดเลยระ → A: **น่าสนใจมากครับ[ชื่อ]** แต่เราอาจไม่ต้องซื้อกล่อง เพราะ **A7C ของเราและ A7 III ที่ถ่ายงาน[ชื่อ] Wi-Fi เองได้ระหว่างถ่าย** ถ้าเน็ตหลุด พอต่อกลับมากล้องจะส่งรูปที่ค้างให้เอง (จากคู่มือ Sony ยังไม่ได้ลอ (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-27 09:28 · Q: ดูดีๆมึงเข้ามาเชื่อมต่อได้ → A: **[ชื่อ] ผมเจอเครื่องและช่องเชื่อมต่อที่เปิดอยู่แล้ว แต่ vivo ยังปฏิเสธ iMac ตอนยืนยันตัว** ผมเลยยังลงแอปไม่ได้ - **เมื่อก่อนเข้าได้จริง:** No.5 เข้าได้เมื่อ 8 ธ.ค. ผมลองวิธีเดียวกันเมื่อกี้แล้ว แต่ v (full: ψ/memory/logs/omb-body.log)
