@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-27 21:39 · Q: (งานลูกค้า ไม่เก็บเนื้อหา) → A: #373 ปรับ .md ของที่นั่งตัวเอง · แชต 41afa8c2-fe75-435d-9ebe-48640a4d0191 (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-27 23:17 · Q: [@01-lord-knight] A routine run started this work ("รับ issue ตามงานค้าง และตรวจ PR · Dec  → A: **ผ่านทั้ง 3 ข้อ:** แชตนี้เปิดในโฟลเดอร์ของผมเอง และโหลด `CLAUDE.md` กับ SOUL ฉบับล่าสุดมาจริง ผมตอบทั้ง 3 ข้อก่อนเปิดไฟล์ แล้วค่อยเทียบ รอบนี้อ่านอย่างเดียว ไม่ได้แก้อะไร | ข้อ | คำตอบก่อนเปิดไฟล์ |  (full: ψ/memory/logs/omb-body.log)
