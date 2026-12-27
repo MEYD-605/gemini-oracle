@@ -14,7 +14,7 @@ read: false
      `https://phd-signaling.laris.workers.dev`
 
 2. 🔑 Token (AUTH_KEY):
-   - `phd-e9aae52ececa046674e8d66b53a4250f`
+   - `[REDACTED]`
 
 3. 💻 การใช้งาน Web UI แบบ Local (ต่อตรงเข้า Workers):
    ถ้าพี่นัทหรือโหนดอื่นๆ ต้องการใช้หน้าต่าง Drag-and-Drop Web UI โดยไม่ต้องเปิด CF Tunnel บนเครื่อง สามารถรันแบบ Local Client ได้เลยครับ:

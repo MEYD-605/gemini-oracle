@@ -14,9 +14,9 @@ This session established complete operational parity, remote access resilience, 
 
 ### A. Handheld Identity & System AutoLogon
 - **Renaming**: Local account renamed from `onexplayer` to `ClubSGame` (NTFS Junction `C:\Users\ClubSGame` -> `C:\Users\noone`).
-- **Dual User Compatibility**: Created Windows local user `onexplayer` (Password `123121`, Administrator) so legacy devices and scripts can connect via either `ClubSGame` or `onexplayer`.
+- **Dual User Compatibility**: Created Windows local user `onexplayer` (Password `[REDACTED]`, Administrator) so legacy devices and scripts can connect via either `ClubSGame` or `onexplayer`.
 - **Windows AutoAdminLogon**:
-  - `AutoAdminLogon = 1`, `DefaultUserName = ClubSGame`, `DefaultPassword = 123121`, `ForceAutoLogon = 1`
+  - `AutoAdminLogon = 1`, `DefaultUserName = ClubSGame`, `DefaultPassword = [REDACTED]`, `ForceAutoLogon = 1`
   - `DevicePasswordLessBuildVersion = 0`, `LimitBlankPasswordUse = 0`
 - **Reboot Resilience**:
   - Registered Windows Scheduled Task `WSL-Ubuntu-Boot` (BootTrigger `AtStartup`, S4U under `ClubSGame`) to keep WSL2 `Ubuntu-26.04` alive in the background (`sleep infinity`).
@@ -60,7 +60,7 @@ This session established complete operational parity, remote access resilience, 
   - Direct USB4 P2P: `169.254.19.228`
 - **Active Handheld Daemons**:
   - Windows: `AntigravityCliDaemon` (PID 4240, instance `desktop-umn5fjv` on https://antigravity.google.com)
-  - Windows RDP: Port 3389 (`ClubSGame` / `123121`)
+  - Windows RDP: Port 3389 (`ClubSGame` / `[REDACTED]`)
   - WSL2: `103-no10` (tmux), `gmlab` (tmux), `maw-rs.real`, `hermes-agent`, `haos-mcp.ts`
   - Web NAS: FileBrowser on port 8080, HomeAssistant OS on port 8123
 
