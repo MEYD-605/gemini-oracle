@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-27 02:12 · Q: [Check back: at 2026-12-26T18:57:45.067Z you set this to come back now (Sun 27 Dec 02:12,  → A: **รูปงาน[ชื่อ] Drive ครบแล้วครับพี่ 432 รูป** ลิงก์เดิม ใครมีลิงก์ก็เปิดดูได้: [26.12.69 HAPPY NEW YEAR 2027 DTECH](https://drive.google.com/drive/folders/1QN7VqkpjqQQhQAHx9O7LxM8qIwzHZ0W0?usp=sharing (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-27 09:28 · Q: ดูดีๆมึงเข้ามาเชื่อมต่อได้ → A: **[ชื่อ] ผมเจอเครื่องและช่องเชื่อมต่อที่เปิดอยู่แล้ว แต่ vivo ยังปฏิเสธ iMac ตอนยืนยันตัว** ผมเลยยังลงแอปไม่ได้ - **เมื่อก่อนเข้าได้จริง:** No.5 เข้าได้เมื่อ 8 ธ.ค. ผมลองวิธีเดียวกันเมื่อกี้แล้ว แต่ v (full: ψ/memory/logs/omb-body.log)
