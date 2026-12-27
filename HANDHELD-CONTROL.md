@@ -1,3 +1,6 @@
+> 📜 **ประวัติเท่านั้น ห้ามทำตาม (ติดป้าย 2026-12-27 · `sombo-oracle#373`)**: ไฟล์นี้เป็นยุคเครื่องเกม Windows/OneXPlayer ซึ่งเลิกใช้แล้ว
+> เครื่องปัจจุบันคือ `clubsgameback` (AOKZOE A1 Pro) และ `ClubSGame` (FLIP DS) ทั้งคู่เป็น Bazzite Linux · `10-no10` ดูแล · ดู [`GEMINI.md`](GEMINI.md)
+
 # Handheld control (DESKTOP-UMN5FJV / OneXPlayer)
 
 Golf asked Oracle (Grok Bot) to finish parity so no6/no4 can drive this box nearly as well as Oracle.
@@ -10,9 +13,9 @@ ssh desktop-umn5fjv
 # aliases: ssh game | ssh clubsgame | ssh desktop-umn5fjv | umn5fjv
 ssh game "hostname; whoami"
 ```
-- Gaming Handheld ClubSGame, user `ClubSGame` (Password: `123121`, AutoLogon enabled), profile `C:\Users\noone` (junction at `C:\Users\ClubSGame`)
+- Gaming Handheld ClubSGame, user `ClubSGame` (Password: `[REDACTED]`, AutoLogon enabled), profile `C:\Users\noone` (junction at `C:\Users\ClubSGame`)
 - Tailscale SSH already keyed. This is enough for scripts, installs, sensors, power plan.
-- Windows RDP (port 3389): enabled for `ClubSGame` (`123121`), `LimitBlankPasswordUse=0` unlocked.
+- Windows RDP (port 3389): enabled for `ClubSGame` (`[REDACTED]`), `LimitBlankPasswordUse=0` unlocked.
 - Oracle also has Grok Bot Computers when the Grok Bot app is open there — that privilege cannot be granted to Hermes/agy.
 
 ### 2) Antigravity Remote Control (daemon on the handheld)
@@ -68,7 +71,7 @@ f1-fastcopy <src> <dst> [workers]   # 500+ MB/s parallel copy to F1
   - `f1-fastcopy`: transfers 300+ files / 6+ GB in ~11s (533 MB/s)
 - **SMB Shares (NVMe Drive E:)**:
   - `smb://169.254.19.228/Media` (or `/Share` or `/NAS`)
-  - User: `nas` / `NasUser2026!` (or Guest)
+  - User: `nas` / `[REDACTED]` (or Guest)
   - MacLab Desktop mounts: `/Volumes/NAS`, `/Volumes/Share`, `/Volumes/Media`
 - **Web Services**:
   - FileBrowser Web NAS: `http://100.87.51.122:8080` (HTTP 200)

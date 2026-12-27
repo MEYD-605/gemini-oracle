@@ -15,17 +15,21 @@
 | `git checkout -f` | force overwrite working tree |
 | `git clean -f` | ลบ untracked files ทั้งหมด |
 | `git push origin main` | ห้าม push main ตรง |
-| `gh pr merge` | ห้าม merge — รอ Master Bo |
+| `gh pr merge` งานของตัวเอง | คนทำ ≠ คนตรวจ — ให้เพื่อนตรวจและ merge |
 
 ### PR Workflow (บังคับ)
 ```bash
-git checkout -b feat/description
+git fetch origin
+git worktree add -b no6/<topic>-<issue> ../gemini-oracle-wt-<issue> origin/main
+cd ../gemini-oracle-wt-<issue>
 git add [specific-files]
-git commit -m "feat: description"
-git push -u origin feat/description
-gh pr create --title "feat: description" --body "..."
-# หยุด — รอ Master Bo review + approve
+gitleaks protect --staged --redact   # ต้องผ่านก่อน commit/push
+git commit -m "docs: description"
+git push -u origin no6/<topic>-<issue>
+gh pr create --title "..." --body "Refs MEYD-605/sombo-oracle#<issue> ..."
+# หยุด — ให้เพื่อนตรวจและ merge
 ```
+ฉบับเต็ม: [`sombo-oracle/docs/GIT_WORKFLOW.md`](https://github.com/MEYD-605/sombo-oracle/blob/main/docs/GIT_WORKFLOW.md)
 
 ---
 
@@ -49,9 +53,9 @@ gh pr create --title "feat: description" --body "..."
 
 ## Oracle Protocol — เจอ Error
 
-1. **ค้น Oracle ก่อน**: `arra_search` → หา knowledge ที่มี
+1. **ค้น Oracle ก่อน**: `oracle_search` → หา knowledge ที่มี
 2. **ถ้าไม่เจอ** → debug เอง, หา root cause
-3. **แก้ได้แล้ว** → `arra_learn` → บันทึกกลับ Oracle
+3. **แก้ได้แล้ว** → `oracle_learn` → บันทึกกลับ Oracle
 4. **ห้าม** jump ไป workaround ก่อน root cause
 
 ---
