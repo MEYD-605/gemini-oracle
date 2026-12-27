@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-27 16:15 · Q: ดูให้มันแต่งค่าแสงสีให้สวยสมจริงทุกมิติให้กลุ่มคนมันสวย → A: จัดให้เลยครับพี่ — เอาโทนปกติของเราเป็นหลัก แล้วจูนให้ **มีมิติขึ้นจริง** (ดำลึกให้ครุยชัด, ผิวกลุ่มคนเด้งใสสมจริง, สีดอกไม้อิ่มธรรมชาติ, ดึงสายตาเข้าที่คน และคุมฟ้า/แดดแรงไม่ให้แบน) เดี๋ยวทดสอบ 10 ใบ (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-27 16:43 · Q: (งานลูกค้า ไม่เก็บเนื้อหา) → A: @10-no10 · sombo-oracle#350 | ตรวจภาพรอบสอบ 5315a0a · แชต c052ab66-179b-4cf4-ad0a-3f0f17b8bce7 (full: ψ/memory/logs/omb-body.log)
