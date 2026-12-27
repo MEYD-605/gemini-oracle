@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-27 16:43 · Q: (งานลูกค้า ไม่เก็บเนื้อหา) → A: @10-no10 · sombo-oracle#350 | ตรวจภาพรอบสอบ 5315a0a · แชต c052ab66-179b-4cf4-ad0a-3f0f17b8bce7 (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-27 20:17 · Q: มึงจะล็อคไปล็อคมาทำไมวะในเมื่อเรามีโปรแกรมแล้วทำไมทำมั่วไปหมดเลยวะของที่เราทำมามึงไม่เคยใช → A: **[ชื่อ] ผมผิดเองเต็มๆ** — เรามี `clubs-studio` (`98e9293`) อยู่แล้ว แต่ผมดันเขียนสคริปต์เฉพาะกิจทับไปมาหลายรอบ (`v2` → `v3` → กำลังจะล็อก 11 ใบเป็น `v4`) แทนที่จะใช้ระบบและแก้ที่โค้ดโปรแกรมกลางทีเดีย (full: ψ/memory/logs/omb-body.log)
