@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-27 13:53 · Q: [Check back: at 2026-12-27T06:40:07.350Z you set this to come back now (Sun 27 Dec 13:49,  → A: งานรูปรับปริญญาแบบที่ 1 (โทนปกติ + หน้าเนียน) เสร็จครบ 77 รูปแล้วครับ ตอนนี้กำลังเรนเดอร์ภาพตัวอย่างแบบที่ 2 (โทนอาจารย์เพจถนัดซ้ายถ่ายภาพ) เพื่อเทียบกับรูปอ้างอิงก่อนเรนเดอร์เต็มขนาด 72 รูปครับ รอบลอ (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-27 14:21 · Q: (งานลูกค้า ไม่เก็บเนื้อหา) → A: ความคืบหน้าการแต่งรูป · แชต 470b9cc8-7eb7-4eea-8cc0-77c2e708a042 (full: ψ/memory/logs/omb-body.log)
