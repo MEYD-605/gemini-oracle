@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-28 04:53 · Q: (งานลูกค้า ไม่เก็บเนื้อหา) → A: #350 ตรวจภาพชุดเล็ก 3ca129e · แชต e69ebf2f-7c42-4876-b4ad-f0eb0cd2efdf (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-28 09:41 · Q: [Image: original 2400x1664, displayed at 2000x1387. Multiply coordinates by 1.20 to map to → A: **ตรวจครบทุกกลุ่มแล้ว ยังไม่ควร merge `3ca129e`** มีใบเสียหลุดด่าน 3 ใบจาก 100 ใบสุ่มที่ปล่อย และขั้นถอดสีฟ้าทำให้ชุดขาวเป็นปื้น ผลรายใบ 281 แถวอยู่ใน CSV ที่แนบ **F: ใบที่ด่านปล่อย (100 ใบ)** - **ต้อ (full: ψ/memory/logs/omb-body.log)
