@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-28 12:14 · Q: [@10-no10] A routine run started this work ("#350 ตรวจผลรอบเต็ม 3ca129e"): it is your task → A: **ผ่านครับ ไม่มีใบไหนควรกัก เสนอเปิด PR ได้** ทั้ง 4 ใบตรวจที่ 100% ครบจุดที่ต่างเกิน 10/255 แล้ว ไม่พบข้อผิดพลาดใหม่ที่ขวางการส่งมอบ มีเพียงจุดจางๆ ที่ขอบในแขนเสื้อของ `09175` ที่ถอยเล็กน้อยเมื่อซูม  (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-28 14:04 · Q: (งานลูกค้า ไม่เก็บเนื้อหา) → A: @08-agy-nano2 · clubs-studio | No.8 พัฒนาหลัก รอด่าน #350 · แชต 4952a274-a46f-4911-afe9-49e11ed24003 (full: ψ/memory/logs/omb-body.log)
