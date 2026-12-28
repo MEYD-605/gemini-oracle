@@ -45,7 +45,7 @@
     1. **Direct USB4 P2P Cable (20 Gbps)**: `smb://169.254.19.228/Share` (Latency ~0.3 ms, ~2,000 MB/s transfer speed) [VERIFIED LIVE].
     2. **Local Wi-Fi 6E (1.2 Gbps)**: `smb://192.168.1.159/Share` (Latency ~3 ms, wireless freedom within home/lab) [VERIFIED LIVE].
     3. **Tailscale Mesh (Remote)**: `smb://100.87.51.122/Share` (Secure access from any authorized device globally) [VERIFIED LIVE].
-  - **Credentials**: User: `nas` | Pass: `NasUser2026!` (or Guest access enabled).
+  - **Credentials**: User: `nas` | Pass: `[REDACTED]` (or Guest access enabled).
   - **Desktop Integration on MacLab**: Persistent symlinks created at `/Users/admin/Desktop/F1-NAS` and `/Users/admin/Desktop/F1-Share` pointing to `/Volumes/NAS` and `/Volumes/Share`.
 - **Web NAS (FileBrowser)**:
   - Binary deployed to `E:\Tools\FileBrowser\filebrowser.exe`

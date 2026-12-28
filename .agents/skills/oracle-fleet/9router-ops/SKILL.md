@@ -74,7 +74,7 @@ Or read the Antigravity provider config directly from the `9660.js` chunk.
 | **`modelLock_*`** not null | 9Router has temporarily locked this model for this account | Clear the lock in DB + restart |
 
 ## Fleet SSH Access
-- **pimpims-imac**: `sshpass -p "123121" ssh -o StrictHostKeyChecking=no pimpim@100.70.182.22`
+- **pimpims-imac**: `sshpass -p "[REDACTED]" ssh -o StrictHostKeyChecking=no pimpim@100.70.182.22`
 - **uses-imac**: `100.83.15.49` (SSH key issues; use pimpims-imac first)
 - Use `tailscale status` to find all fleet machines and their IPs.
 

@@ -17,7 +17,7 @@ handheld hostname
 - Full sheet: `~/.no6-home/HANDHELD-CONTROL.md` and `HANDHELD-CONTROL.md` in repo root
 - Direct USB4 P2P (20 Gbps): `169.254.19.228` (MacLab `bridge0` -> F1)
 - Fast copy utility: `f1-fastcopy` on MacLab (533 MB/s parallel copy to F1 NVMe)
-- SMB Mounts: `/Volumes/NAS`, `/Volumes/Share`, `/Volumes/Media` (`nas` / `NasUser2026!`)
+- SMB Mounts: `/Volumes/NAS`, `/Volumes/Share`, `/Volumes/Media` (`nas` / `[REDACTED]`)
 - Web Services: FileBrowser (`http://100.87.51.122:8080`), Home Assistant (`http://100.87.51.122:8123`)
 
 ## Rules
