@@ -27,4 +27,4 @@ LAST_UPDATED: 2026-11-28 04:42 +07
 ## Active Work & Blockers
 - [ ] Standing: P'Nat 25-book shelf (`ψ/learn/pnat-books-master-index.md`) & Messenger "ปัญจวัคKEY" (`2020188088851429`) watch.
 - [ ] Blocker for No.6 ↔ No.8 OMB buddy chat: `agy-mcp-compact.py` still caps at 880B while `agy v1.5.18` drops tools >741B (drops `coordinate_bots` at 742B on both No.6 & No.8) — awaiting No.1/Bo GO to lower cap to 700B.
-**OMB body (auto)**: 2026-12-28 10:21 · Q: โดยเฉพาะรูปวันนี้นะเว้ยกล้องโม เขามีหลายเม้ม [OpenMausBot: your step "Bash: cat > /tmp/in2 → A: เจอเมมของพี่โมแล้วทั้งสองใบครับ **ผมเอาเฉพาะรูปวันนี้ 280 ใบ** ไม่ดึงรูปวันก่อนๆ มา - **เมมใบแรก (30 GB):** รูปวันนี้ 244 ใบ - **เมมใบที่สอง (239 GB):** รูปวันนี้ 280 ใบ มีชื่อไฟล์ครบทั้ง 244 ใบของเมม (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-28 10:49 · Q: [Image: original 2420x820, displayed at 2000x678. Multiply coordinates by 1.21 to map to o → A: **`a99c7aa` ยังไม่ผ่านด้านภาพ ติดใบเดียวคือ DSC09157 ซึ่งควรกัก แต่ตอนนี้ด่านปล่อย** ส่วนเสื้อลูกไม้ม่วงแก้ได้ผล ไม่ขวางแล้ว **09157:** ชายเสื้อด้านซ้ายเป็นเทาแล้ว แต่ด้านขวาชิดแขนแดงยังฟ้า ราว x 3590 (full: ψ/memory/logs/omb-body.log)
