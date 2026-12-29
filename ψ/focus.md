@@ -12,4 +12,4 @@
 - **คลังความรู้**: ดูแลหลัก `ψ/learn/pnat-books/` (นับไฟล์สด 28 ธ.ค. 69 = `108` PDF; ข้อมูลดัชนีรอบก่อน 15 ธ.ค. อยู่ที่ 98 เล่ม)
 - **ช่องทางความรู้ประจำ**: ติดตามอัปเดตกลุ่ม "ปัญจวัคKEY" โดยกันข้อมูลลับและข้อมูลลูกค้า
 - **ท่อความจำกลาง**: `arra-memory`, `arra-v4`, `relic5`, `structor`
-**OMB body (auto)**: 2026-12-29 13:17 · Q: (งานลูกค้า ไม่เก็บเนื้อหา) → A: (ชื่อเรื่องมาจากข้อความในแชต จึงไม่เก็บ) · แชต 4ac19de8-9eb8-4737-a6ad-f16e5907a710 (full: ψ/memory/logs/omb-body.log)
+**OMB body (auto)**: 2026-12-29 13:45 · Q: [@01-lord-knight] MEYD-605 asked: "ทำให้เสร็จเลยให้มันใช้ได้". This is your task, sent on  → A: กำลังเปิด https://www.facebook.com/me ในแท็บ Browser เพื่อตรวจสถานะการล็อกอิน Facebook ครับ 1. **ขึ้นหน้าเข้าสู่ระบบ** (ถูกเปลี่ยนเส้นทางจาก `https://www.facebook.com/me` ไป `https://www.facebook.com/ (full: ψ/memory/logs/omb-body.log)
