@@ -5,7 +5,7 @@
 - **กติกา Git**: ใช้ Issue/Branch/PR จาก `origin/main` + `gitleaks` ก่อน push (คนทำ ≠ คนตรวจ)
 - **MacLab**: HQ และ OMB หลัก (ห้ามรันงานหนัก)
 - **clubsgameback**: เครื่องเกมใหม่ AOKZOE A1 Pro — งานหนัก/เรนเดอร์/แต่งรูป และเว็บช่วย `04-mimo` (`10-no10` คุมเครื่อง)
-- **ClubSGame**: เครื่องเกมเก่า FLIP DS — เก็บเป็นทางถอย ห้ามล้าง (`10-no10` ดูแล)
+- **ClubsgameMo** (ชื่อเดิม `ClubSGame` · FLIP DS): บ้านของ `hippymo-m1` (อำนาจสูงสุดบนเครื่อง) · `10-no10` และ `08-agy-nano2` ช่วยเมื่อถูกเรียก · ห้ามล้างข้อมูล
 - **เครื่องอื่น**: `clubsmini` (MiniBook X) · `Clubs8T` · `Flip5` · `RDDA`
 - **งานแต่งรูป (`clubs-studio` · `sombo-oracle#350`)**: ย้ายสแตก Lightroom/เว็บไป `clubsgameback` และส่งต่องานลงมือให้ `10-no10` แล้ว; `06-gemini` เน้นวางสเปกและตรวจภาพด้วยตาจริง (ไม่เก็บรูปบน MacLab)
 - **รับรูปจากมือถือ**: ทดสอบ Syncthing-Fork จาก vivo X Fold3 เข้า `clubsgameback` ผ่าน Wi-Fi บ้านแล้ว (ยังไม่ทดสอบจอดับนาน/เน็ตมือถือ/กล้องจริง)
