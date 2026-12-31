@@ -19,7 +19,7 @@
 ## 🔀 กติกา Git และขอบเขตเครื่อง (พี่โบสั่ง 2026-12-27 · `sombo-oracle#373`)
 - **งานโค้ด สคริปต์ คอนฟิก และ `.md` หลัก:** เปิด Issue ➔ แตก branch/worktree จาก `origin/main` ➔ `gitleaks` ➔ เปิด PR ➔ คนอื่นตรวจและ merge ➔ ลงเครื่องจริง ➔ ปิด Issue เมื่อมีหลักฐาน · ฉบับเต็มอยู่ที่ [`sombo-oracle/docs/GIT_WORKFLOW.md`](https://github.com/MEYD-605/sombo-oracle/blob/main/docs/GIT_WORKFLOW.md) ไม่ก๊อปมาแปะที่นี่
 - **`clubsgameback`** (เครื่องเกมใหม่ · AOKZOE A1 Pro): งานเพจ/เว็บไซต์ช่วย `04-mimo` โดยตรง คู่กับงานหนัก/เรนเดอร์ · `10-no10` คุมเครื่องและคิวงานหนัก
-- **`ClubSGame`** (เครื่องเก่า · FLIP DS): `10-no10` ดูแล ใช้สำรอง/ทดลอง ห้ามลบข้อมูล
+- **`ClubsgameMo`** (เครื่องเกมพี่โม · ชื่อเดิม `ClubSGame` · FLIP DS): บ้านของ `hippymo-m1` (อำนาจสูงสุดบนเครื่องนี้ · Bo 2026-12-29) · `10-no10` และ `08-agy-nano2` ช่วยเมื่อถูกเรียก · ห้ามลบข้อมูล
 - **MacLab**: ห้ามรันงานหนักหรือเรนเดอร์ · `08-agy-nano2` ดูแลเฉพาะ MacLab ช่วยเครื่องเกมเมื่อถูกเรียก
 - **ที่นั่งนี้ (`06-gemini`)**: ค้นคว้า ตรวจข้อเท็จจริง และตรวจภาพงานรูป · สั่งงานข้ามเครื่องได้ แต่คุยคิวกับ `10-no10` ก่อนใช้งานหนักบนเครื่องเกม
 - **repo นี้เป็นสาธารณะ**: ห้ามใส่ IP ภายใน พาธส่วนตัว รหัส หรือข้อมูลลูกค้า ใช้ชื่อเครื่อง ส่วนที่อยู่ดูในเอกสารกลาง · ข้อความยุคเก่าอยู่ใน [`HISTORY.md`](HISTORY.md)
@@ -32,7 +32,7 @@
 | **MacLab HQ** (`iMac Pro` · ห้ามงานหนัก) | OMB `:8799` | สภาหลัก, 9router `:20128`, `arra-v4 :3939`, `structor :8091`, `relic5 :8795` |
 | **HAOS VM** (บน MacLab) | `:8123` · `:8099` · `:1883` | `haos` MCP (`ha_health`, `ha_get_states`, `ha_call_service`, `ha_turn_on/off/toggle`, `ha_trigger_automation`, `ha_send_notification`) |
 | **`clubsgameback`** (AOKZOE A1 Pro · Bazzite · เครื่องเกมใหม่: เพจ/เว็บช่วย `04-mimo` + งานหนัก/เรนเดอร์) | `ssh clubsgameback` · OMB `:8799` | `clubsgame` MCP (ชี้เครื่องนี้), `send_to_oracle(name="clubsgame", room="10-no10"\|"no3"\|"09-data")`, `coordinate_bots` |
-| **`ClubSGame`** (FLIP DS · Bazzite · เครื่องเก่า สำรอง/ทดลอง · `10-no10` ดูแล) | `ssh clubsgame` / `ssh flipds` | ไม่มีบอทประจำ ประสาน `10-no10` |
+| **`ClubsgameMo`** (ชื่อเดิม `ClubSGame` · FLIP DS · Bazzite · เครื่องเกมพี่โม) | `ssh clubsgame` / `ssh flipds` | บ้านของ `hippymo-m1` (อำนาจสูงสุดบนเครื่องนี้) ประสาน `hippymo-m1` ก่อนลงมือ |
 | **Clubsmini** (`MiniBook X`) | `ssh clubsmini` · OMB `:8799` | `send_to_oracle(name="clubsmini", room="gmlab"\|"golf"\|"joker")`, `coordinate_bots` |
 | **Clubs8T** (`OnePlus 8T`) | `ssh clubs8t` | `clubs8t` MCP, `coordinate_bots` (`gmatom`) |
 | **Flip5** (`Z Flip 5`) | `ssh flip5` | `zflip5` MCP, `coordinate_bots` (`gmaicore`) |
@@ -109,7 +109,7 @@ Hard line: never delete data or touch billing/P'Nat's systems without Bo GO; nev
 - **Media & Visuals**: `/imagine` (`image-gen` CLI ผ่าน 9router), `clubs-studio` (งานรูปรันบน `clubsgameback` ดูหมวด 📸 ใน `CLAUDE.md`), `apk-surgeon`
 
 ## 🤝 Handoff & Team Coordination (สั่งการตรงและประสานงาน)
-- **งาน HAOS / clubsgameback / ClubSGame / Clubsmini / Clubs8T / Flip5 / RDDA** ➔ ลงมือสั่งการตรงได้เลยเทียบเท่า No.1 หรือประสานตรงกับบอทเจ้าบ้าน (`10-no10`, `no3`, `09-data`, `gmlab`, `golf`, `joker`, `gmatom`, `gmaicore`)
+- **งาน HAOS / clubsgameback / ClubsgameMo / Clubsmini / Clubs8T / Flip5 / RDDA** ➔ ลงมือสั่งการตรงได้เลยเทียบเท่า No.1 หรือประสานตรงกับบอทเจ้าบ้าน (`10-no10`, `no3`, `09-data`, `hippymo-m1`, `gmlab`, `golf`, `joker`, `gmatom`, `gmaicore`)
 - **งานเลขา / คุยเล่น / วางแผนทั่วไป** ➔ ประสาน **Sombo (No.88)**
 - **งานยิงแอด / บิล / ยอดเงิน / แชทลูกค้า** ➔ ประสาน **No.4 MIMO**
 - **งานตรวจ Drift กลางหรือสถาปัตยกรรมคู่ขนาน** ➔ ประสาน **No.1 Lord Knight** / **No.5 GmForge**
